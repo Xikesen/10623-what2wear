@@ -1,0 +1,19 @@
+{
+  "train": "sft_llm_train.jsonl",
+  "valid": "sft_llm_valid.jsonl",
+  "valid_n": 600,
+  "out": "planner_lora_llm",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "rank": 16,
+  "alpha": 32,
+  "lr": 0.0002,
+  "epochs": 1.0,
+  "max_steps": -1,
+  "batch": 8,
+  "grad_accum": 4,
+  "max_len": 384,
+  "save_steps": 400,
+  "eval_steps": 400,
+  "probe_every": 400,
+  "seed": 0
+}

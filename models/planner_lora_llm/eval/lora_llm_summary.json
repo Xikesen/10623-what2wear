@@ -1,0 +1,34 @@
+{
+  "valid_llm": {
+    "n": 500,
+    "valid": 1.0,
+    "n_slots": 5.044,
+    "clash": 0.0,
+    "english": 0.996,
+    "slot_P": 0.7613,
+    "slot_R": 0.7893,
+    "slot_F1": 0.7651,
+    "gold_n_slots": 4.91,
+    "sec_per_plan": 0.373
+  },
+  "test_titles": {
+    "n": 1000,
+    "valid": 1.0,
+    "n_slots": 5.024,
+    "clash": 0.0,
+    "english": 1.0,
+    "slot_P": 0.7662,
+    "slot_R": 0.7662,
+    "slot_F1": 0.7572,
+    "gold_n_slots": 5.062,
+    "sec_per_plan": 0.582
+  },
+  "probe": {
+    "n": 9,
+    "valid": 1.0,
+    "n_slots": 5.2222,
+    "clash": 0.0,
+    "english": 1.0,
+    "sec_per_plan": 0.863
+  }
+}

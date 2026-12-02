@@ -1,0 +1,40 @@
+{
+  "valid_llm": {
+    "n": 500,
+    "valid": 1.0,
+    "n_slots": 5.078,
+    "clash": 0.0,
+    "english": 0.992,
+    "distinct_item_ratio": 0.7377,
+    "top_item_share": 0.04,
+    "slot_P": 0.7443,
+    "slot_R": 0.7661,
+    "slot_F1": 0.7402,
+    "gold_n_slots": 4.91,
+    "sec_per_plan": 0.44
+  },
+  "test_titles": {
+    "n": 500,
+    "valid": 1.0,
+    "n_slots": 5.152,
+    "clash": 0.0,
+    "english": 0.988,
+    "distinct_item_ratio": 0.7484,
+    "top_item_share": 0.052,
+    "slot_P": 0.7362,
+    "slot_R": 0.7437,
+    "slot_F1": 0.7269,
+    "gold_n_slots": 5.096,
+    "sec_per_plan": 0.349
+  },
+  "probe": {
+    "n": 9,
+    "valid": 1.0,
+    "n_slots": 5.3333,
+    "clash": 0.0,
+    "english": 1.0,
+    "distinct_item_ratio": 0.9792,
+    "top_item_share": 0.2222,
+    "sec_per_plan": 0.6
+  }
+}
