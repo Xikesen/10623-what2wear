@@ -4,7 +4,7 @@ results/
 # The line above also matches Results/ on case-insensitive filesystems (macOS).
 !Results/
 stores/
-datasets/
+/datasets/
 logs/
 *.db
 *.faiss
