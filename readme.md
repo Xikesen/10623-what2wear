@@ -32,10 +32,12 @@ The selector is built on our replication of OutfitTransformer ([Sarkar et al., W
 | Request-plan training pairs (61,929, LLM-written requests) | Done (Xinyu) |
 | LoRA planner (Qwen2.5-3B) and B2 (prompted planner) | Done (Xinyu) |
 | Planner data-source ablation (LLM requests / templates / titles) | Done (Xinyu) |
-| Planner scripts and training pairs in this repository | Next (Xinyu; currently on NERSC) |
-| Full pipeline code: planner -> FashionCLIP pools -> selector (`src/pipeline`, steps 7-9) | Done (code; not run yet) |
+| Request-outfit pairs in this repository (`data/pairs/`) | Done (Xinyu) |
+| 150 hand-written test requests (`data/pairs/human/outfit_requests.txt`) | Done (Ziyue) |
+| Planner scripts in this repository | Next (Xinyu; currently on NERSC) |
+| Full pipeline code: planner -> FashionCLIP pools -> selector (`src/pipeline`, steps 7-9) | Done (code); LoRA planner smoke test on real requests OK |
+| Outfit prior: flow-matching generator of item image embeddings (`src/generator`, step 10) | Done (code, mock-tested; not trained yet) |
 | End-to-end results, ablations, demo images (`final_pipeline_colab.ipynb`) | Next |
-| 150 hand-written test requests | Next (all) |
 | Full pipeline, ablations, demo | Next (Coco) |
 | Human evaluation, poster | Next (all) |
 
@@ -133,8 +135,10 @@ src/
     7_plan.py                       full pipeline 1/2: planner (LoRA or prompted) writes plans for the queries
     8_pipeline_eval.py              full pipeline 2/2: plans -> FashionCLIP pools -> selector -> metrics
     9_demo.py                       one request -> outfits, printed and saved as an image grid
+    10_train_generator.py           train the outfit prior (flow matching, or the regression ablation)
   textcond/                         request-outfit pairs, fast batched scoring (new; see its README)
   pipeline/                         planner (prompt, plan parser, Qwen + LoRA) and the end-to-end composition
+  generator/                        outfit prior: request + planned slots -> one FashionCLIP image embedding per slot
   data/      Polyvore datasets (Hugging Face mirror) and collate functions
   models/    OutfitTransformer, its CLIP variant, and the text-conditioned selector
   demo/      Gradio demo from the original repository
@@ -195,12 +199,27 @@ python -m src.run.8_pipeline_eval --plans results/plans/lora_t07_s3.jsonl --n_pl
 python -m src.run.8_pipeline_eval --slots oracle --titles_json polyvore_outfit_titles.json --selector cp \
     --selector_checkpoint checkpoints/compatibility_clip_seed42/epoch_44.pth --judge_checkpoint $JUDGE --out_name check_oracle_cp
 
-# 10. Demo
+# 10. Outfit prior (generative): train on data/pairs train files, then retrieve with generated image embeddings
+python -m src.run.10_train_generator --project_name flow_v1
+python -m src.run.10_train_generator --objective regress --project_name regress_v1     # ablation
+python -m src.run.8_pipeline_eval --plans results/plans/lora_t07_s3.jsonl --n_plans 1 \
+    --selector textcond --selector_checkpoint checkpoints/textcond_v1/best.pth \
+    --query gen --generator_checkpoint checkpoints/generator_flow_v1/best.pth \
+    --judge_checkpoint $JUDGE --out_name e2e_full_gen
+#   --query mix --mix 0.5 (generated + text), --gen_samples 3, --gen_temp 0.5, --guidance 2
+
+# 11. Demo (add --query gen --generator_checkpoint ... to use the outfit prior)
 python -m src.run.9_demo --request "a vintage casual look for an autumn date, with a brown jacket" \
     --selector_checkpoint checkpoints/textcond_v1/best.pth --save results/demo/autumn_date.png
 ```
 
-`final_pipeline_colab.ipynb` runs steps 9-10 for every row of the final tables.
+**Outfit prior.** The planner writes a text plan; retrieval used to compare the FashionCLIP *text* embedding of each slot
+description with the catalog's *image* embeddings. The outfit prior (`src/generator/flow_prior.py`, 6-layer transformer,
+conditional flow matching) instead generates the *image* embedding of every planned slot jointly, conditioned on the
+request and the descriptions, as the prior of DALL-E 2 does for single images. Several samples per plan give different
+outfits. It is trained only on the train files of `data/pairs/`.
+
+`final_pipeline_colab.ipynb` runs steps 9-11 for every row of the final tables.
 
 Add `--demo` to the training and test scripts for a quick smoke test on 3 batches.
 

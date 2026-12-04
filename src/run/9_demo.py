@@ -19,6 +19,7 @@ from ..data.datasets import polyvore
 from ..models.load import load_model
 from ..models.text_cond_outfit_transformer import load_textcond
 from ..pipeline.planner import SYSTEM, Planner, parse_plan
+from ..generator.flow_prior import generate_plan_queries, load_prior
 from ..pipeline.system import Catalog, compose
 from ..textcond.common import ItemTable, encode_texts, slot_sort_key
 
@@ -37,6 +38,14 @@ def parse_args():
     p.add_argument('--temperature', type=float, default=0.7)
     p.add_argument('--selector', choices=['none', 'cp', 'textcond'], default='textcond')
     p.add_argument('--selector_checkpoint', type=str, default=None)
+    p.add_argument('--query', choices=['text', 'gen', 'mix'], default='text',
+                   help='retrieval query per slot: text embedding, generated image embedding, or both')
+    p.add_argument('--generator_checkpoint', type=str, default=None)
+    p.add_argument('--mix', type=float, default=0.5)
+    p.add_argument('--gen_samples', type=int, default=1)
+    p.add_argument('--gen_steps', type=int, default=25)
+    p.add_argument('--guidance', type=float, default=1.0)
+    p.add_argument('--gen_temp', type=float, default=1.0, help='generator noise temperature (< 1: less diverse)')
     p.add_argument('--catalog', choices=['all', 'test'], default='all')
     p.add_argument('--polyvore_dir', type=str, default='./datasets/polyvore')
     p.add_argument('--polyvore_type', type=str, default='nondisjoint')
@@ -136,14 +145,25 @@ def main(args):
         selector = load_model(model_type='clip', checkpoint=args.selector_checkpoint).eval()
     elif args.selector == 'textcond':
         selector = load_textcond(checkpoint=args.selector_checkpoint, device=device).eval()
+    prior = load_prior(args.generator_checkpoint, device) if args.query != 'text' else None
 
     # 3. Outfits
     results = []
     for ri, (req, plans) in enumerate(zip(requests, plans_per_req)):
         q = emb[req]
-        plan_embs = [{s: (emb[d] if d else q) for s, d in p.items()} for p in plans if p]
-        if not plan_embs:
-            plan_embs = [{s: q for s in ('tops', 'bottoms', 'shoes')}]
+        kept = [p for p in plans if p] or [{s: None for s in ('tops', 'bottoms', 'shoes')}]
+        plan_embs = [{s: (emb[d] if d else q) for s, d in p.items()} for p in kept]
+        if prior is not None:
+            gen = generate_plan_queries(prior, q, [{s: (emb[d] if d else None) for s, d in p.items()} for p in kept],
+                                        args.gen_samples, args.gen_steps, args.guidance, seed=args.seed + ri,
+                                        temperature=args.gen_temp)
+            text_plans, plan_embs = plan_embs, []
+            for si in range(args.gen_samples):
+                for pi, tp in enumerate(text_plans):
+                    g = gen[pi][si]
+                    plan_embs.append({s: (tp[s] if s not in g else g[s] if args.query == 'gen' else
+                                          torch.nn.functional.normalize(args.mix * g[s] + (1 - args.mix) * tp[s], dim=0))
+                                      for s in tp})
         outfits, scores, _ = compose(plan_embs, q, catalog, table, args.selector, selector, M=args.M,
                                      N=args.N, N_small=args.N_small, max_combos=args.max_combos, beam=args.beam)
         named = [{s: table.item_id(r) for s, r in o.items()} for o in outfits]
