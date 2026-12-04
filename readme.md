@@ -17,7 +17,7 @@ request ─► LLM planner ─► FashionCLIP (frozen) ─► text-conditioned O
 
 The selector is built on our replication of OutfitTransformer ([Sarkar et al., WACV 2023](https://arxiv.org/abs/2204.04812)), using the open-source implementation by Wonjun Oh ([owj0421/outfit-transformer](https://github.com/owj0421/outfit-transformer)).
 
-## Status (midway, Nov 20 2026)
+## Status (updated Dec 2 2026)
 
 | Part | Status |
 |---|---|
@@ -25,7 +25,19 @@ The selector is built on our replication of OutfitTransformer ([Sarkar et al., W
 | OutfitTransformer compatibility (CP) replication | Done |
 | Baseline B1: zero-shot FashionCLIP retrieval | Done |
 | Component tests: prompted planner, CP model as selector | Done |
-| LoRA planner, text-conditioned selector, B2/B3, judge model | Next |
+| Judge model (second CP model, seed 7) | Done (Ziyue) |
+| CIR model and FITB | Done (Ziyue) |
+| Text-conditioned selector and baseline B3 (CP rerank) | Done (Ziyue) |
+| Main comparison: B1 vs. B3 vs. text-conditioned selector | Done (Ziyue) |
+| Request-plan training pairs (61,929, LLM-written requests) | Done (Xinyu) |
+| LoRA planner (Qwen2.5-3B) and B2 (prompted planner) | Done (Xinyu) |
+| Planner data-source ablation (LLM requests / templates / titles) | Done (Xinyu) |
+| Planner scripts and training pairs in this repository | Next (Xinyu; currently on NERSC) |
+| Full pipeline code: planner -> FashionCLIP pools -> selector (`src/pipeline`, steps 7-9) | Done (code; not run yet) |
+| End-to-end results, ablations, demo images (`final_pipeline_colab.ipynb`) | Next |
+| 150 hand-written test requests | Next (all) |
+| Full pipeline, ablations, demo | Next (Coco) |
+| Human evaluation, poster | Next (all) |
 
 ### Replication (Polyvore nondisjoint test)
 
@@ -35,8 +47,10 @@ The selector is built on our replication of OutfitTransformer ([Sarkar et al., W
 | Original repository, CLIP | 0.95 | 69.24 | |
 | Ours, 10 epochs (pilot) | 0.856 | 51.7\* | 0.23 A100-h |
 | Ours, 50 epochs (best epoch 44) | **0.943** | 64.3\* | 1.2 A100-h |
+| Ours, seed 7 (judge, best epoch 46) | 0.942 | | 3.8 T4-h |
+| Ours, CIR model (best epoch 6) | | 65.8 | 0.4 L4-h |
 
-\*Our FITB picks the candidate whose completed outfit the CP model scores highest. The repository's FITB uses a separately trained retrieval (CIR) model, so the two are not directly comparable.
+\*Scored with the CP model: we pick the candidate whose completed outfit the CP model scores highest. The repository's FITB uses a separately trained retrieval (CIR) model; our CIR model (warm-started from the CP checkpoint) reaches 65.8%. The seed-7 model matches the replication within 0.001 AUC, so the replication is stable across seeds.
 
 ### Baseline B1 and component tests
 
@@ -51,10 +65,56 @@ The judge here is the replicated CP model; B1 does not use it to select items.
 - **Prompted planner** (Qwen2.5-3B-Instruct, not fine-tuned): valid plans for 3 of 10 requests.
 - **CP model as selector**: a real test outfit hidden among 625 candidates is ranked first 16% of the time and in the top 10 42% of the time (median rank 15.5; random 313).
 
+### Text-conditioned selector (after midway)
+
+The selector adds one request token, `W q + t_req`, to the replicated OutfitTransformer (`W` initialised as `[I; I]`, `t_req = 0`, all other weights from the CP checkpoint). It is trained for 10 epochs with focal loss on positives (50%), compatibility negatives (25%, same-category item swaps) and relevance negatives (25%, another outfit), using filtered titles of training outfits as requests (52,808 outfits, 6,812 distinct titles). The best epoch is 9.
+
+**Does the request token read the request?** Pairwise test AUC on 9,908 test outfits with a usable title:
+
+| Model | Relevance | Compatibility | All |
+|---|---|---|---|
+| CP model (no request) | 0.497 | 0.871 | 0.684 |
+| Text-conditioned selector | **0.771** | 0.854 | **0.813** |
+
+The CP model is at chance on relevance negatives; the request token raises relevance AUC to 0.771 (0.569 at the warm start, so the gain is learned) for a 0.017 loss in compatibility AUC.
+
+**Main comparison** on 2,000 test titles (M = 3, oracle slot set, 47,854-item test catalog). All rows share B1's top-10 FashionCLIP pools per slot (3 for small accessories), so Recall@10 is 3.4% and valid outfits 83.3% for every row. All rows are graded by the seed-7 judge, which no system uses for selection (it gives B1 0.357, vs. 0.343 from the replicated CP model in the midway table). Latency excludes the judge and is measured on a T4.
+
+| System | Judge compat. | CLIP score | GT in outfit 1 | GT in any of M | Diversity | s/query |
+|---|---|---|---|---|---|---|
+| B1 zero-shot | 0.357 | **0.256** | **0.76%** | **1.66%** | **0.456** | 0.002 |
+| B3 CP rerank | **0.800** | 0.246 | 0.67% | 0.99% | 0.152 | 0.098 |
+| Text-conditioned selector | 0.723 | 0.247 | 0.72% | 1.02% | 0.124 | 0.119 |
+
+Joint selection raises judge compatibility from 0.357 to 0.72-0.80, so the first half of our hypothesis holds. The request token does not yet add relevance once the pools are filtered by FashionCLIP: the selector's CLIP score and ground-truth hits are within 0.001 and 0.05 points of B3 (not tested for significance), and it gives up 0.077 judge compatibility. Likely reasons: training relevance negatives are much easier than choosing among 10 already-relevant items; the judge shares B3's architecture, data and objective; and titles are short and often shared. Both rerankers also return near-duplicate outfits (diversity 0.15 and 0.12 vs. 0.46 for B1). Next steps: harder relevance negatives (outfits retrieved for the same title) and a diversity penalty across the M outfits.
+
+### LoRA planner (after midway)
+
+Polyvore has no user requests, so each training pair keeps a real outfit as the target and only writes the request side: item names are cleaned (brands, prices and URL codes removed), then Qwen2.5-7B-Instruct writes three requests per outfit (occasion, style, and one naming an item), which are filtered and de-duplicated. This gives 61,929 training and 6,057 validation pairs. The planner is Qwen2.5-3B-Instruct with LoRA (r = 16, alpha = 32, dropout 0.05, all attention and MLP projections, 29.9M trainable parameters), trained for 1 epoch (1,935 steps, lr 2e-4, effective batch 32) in 85 minutes on one A100 40 GB. The adapter is in `models/planner_lora_llm/`; the full report is `Results/planner/planner_progress.html`.
+
+On 500 validation requests (the system samples at T = 0.7):
+
+| | B2 (prompted) | LoRA, greedy | LoRA, T = 0.7 | LoRA, T = 1.0 |
+|---|---|---|---|---|
+| Valid plans | 9.4% | 100% | 100% | 99.8% |
+| Slots per plan (real outfits: 4.91) | 8.86 | 5.04 | 5.08 | 4.98 |
+| Dress together with top or bottom | 80.2% | 0% | 0% | 0% |
+| Slot precision / recall | 0.51 / 0.88 | 0.76 / 0.79 | 0.74 / 0.77 | 0.73 / 0.74 |
+| Slot F1 | 0.61 | 0.77 | 0.74 | 0.72 |
+| Distinct item descriptions | | 0.18\* | 0.74 | 0.88 |
+| Anchor item kept (148 requests naming an item) | 83% | 93% | 89% | |
+
+\*Measured on 1,000 test titles: greedy decoding repeats an average item ("black white striped crop top" in 516 plans), so the system samples at T = 0.7. On the 1,000 test titles B2 writes 10.1% valid plans (slot F1 0.58) and the greedy LoRA planner 100% (0.76).
+
+A data-source ablation (three LoRA runs on the same 8,850 outfits, one request source each) shows that plan structure barely depends on the source, but a planner trained on outfit titles keeps only about half of the items a request names, because titles rarely name items. Known limits: requests that name several items, formal occasions (Polyvore outfits are young and casual), and a few product names that survive cleaning. Retrieval metrics for B2 and the planner (plans -> FashionCLIP -> Recall@10, judge compatibility) are next.
+
 ## Repository layout
 
 ```
 midway_colab_A100.ipynb          Colab notebook for all midway runs (with outputs)
+final_pipeline_colab.ipynb       Colab notebook: full pipeline, end-to-end table, ablations, demo images
+models/planner_lora_llm/         LoRA adapter of the planner (Qwen2.5-3B-Instruct), train args, eval summaries
+Results/planner/                 planner progress report and training loss curve
 Results/Test/
   model_tests.ipynb              component tests, first run (NERSC)
   model_tests_colab.ipynb        component tests rerun on Colab with our CP checkpoint
@@ -67,8 +127,16 @@ src/
     3_train_complementary.py        train the CIR model
     3_test_complementary.py         FITB accuracy using the CIR model
     4_baseline_b1.py                baseline B1 and its metrics              (new)
+    5_rerank_eval.py                main comparison: B1, B3, text-conditioned selector  (new)
+    6_train_textcond.py             train the text-conditioned selector      (new)
+    6_test_textcond.py              pairwise relevance / compatibility AUCs  (new)
+    7_plan.py                       full pipeline 1/2: planner (LoRA or prompted) writes plans for the queries
+    8_pipeline_eval.py              full pipeline 2/2: plans -> FashionCLIP pools -> selector -> metrics
+    9_demo.py                       one request -> outfits, printed and saved as an image grid
+  textcond/                         request-outfit pairs, fast batched scoring (new; see its README)
+  pipeline/                         planner (prompt, plan parser, Qwen + LoRA) and the end-to-end composition
   data/      Polyvore datasets (Hugging Face mirror) and collate functions
-  models/    OutfitTransformer and its CLIP variant
+  models/    OutfitTransformer, its CLIP variant, and the text-conditioned selector
   demo/      Gradio demo from the original repository
   evaluation/, utils/
 ```
@@ -93,7 +161,46 @@ python -m src.run.2_test_fitb_cp      --checkpoint checkpoints/compatibility_cli
 # 4. Baseline B1
 python -m src.run.4_baseline_b1 --titles_json polyvore_outfit_titles.json \
     --judge_checkpoint checkpoints/compatibility_clip_seed42/epoch_44.pth --n_queries 2000
+
+# 5. Judge model: a second CP model with another seed, used only for grading
+python -m src.run.2_train_compatibility --n_epochs 50 --seed 7 --project_name judge_seed7 --n_workers_per_gpu 2
+
+# 6. CIR model (warm-started from the CP checkpoint) and FITB
+python -m src.run.3_train_complementary --checkpoint checkpoints/compatibility_clip_seed42/epoch_44.pth \
+    --n_epochs 20 --project_name seed42 --n_workers_per_gpu 8
+python -m src.run.3_test_complementary --checkpoint checkpoints/complementary_clip_seed42/epoch_6.pth
+
+# 7. Text-conditioned selector: train, then pairwise test AUCs
+python -m src.run.6_train_textcond --cp_checkpoint checkpoints/compatibility_clip_seed42/epoch_44.pth \
+    --titles_json polyvore_outfit_titles.json --n_epochs 10 --project_name v1
+python -m src.run.6_test_textcond --checkpoint checkpoints/textcond_v1/best.pth \
+    --cp_checkpoint checkpoints/compatibility_clip_seed42/epoch_44.pth \
+    --titles_json polyvore_outfit_titles.json --out_name textcond_v1
+
+# 8. Main comparison: --selector none (B1), cp (B3) or textcond
+JUDGE=checkpoints/compatibility_clip_judge_seed7/epoch_46.pth
+python -m src.run.5_rerank_eval --selector none --judge_checkpoint $JUDGE --titles_json polyvore_outfit_titles.json
+python -m src.run.5_rerank_eval --selector cp --selector_checkpoint checkpoints/compatibility_clip_seed42/epoch_44.pth \
+    --judge_checkpoint $JUDGE --titles_json polyvore_outfit_titles.json
+python -m src.run.5_rerank_eval --selector textcond --selector_checkpoint checkpoints/textcond_v1/best.pth \
+    --judge_checkpoint $JUDGE --titles_json polyvore_outfit_titles.json
+
+# 9. Full pipeline (pip install peft). Plans are written once, then reused for every selector.
+python -m src.run.7_plan --planner lora --adapter_dir models/planner_lora_llm \
+    --titles_json polyvore_outfit_titles.json --n_samples 3 --temperature 0.7 --out_name lora_t07_s3
+python -m src.run.8_pipeline_eval --plans results/plans/lora_t07_s3.jsonl --n_plans 1 \
+    --selector textcond --selector_checkpoint checkpoints/textcond_v1/best.pth \
+    --judge_checkpoint $JUDGE --out_name e2e_full
+# Sanity check: oracle slots reproduce 5_rerank_eval.py (here the B3 row)
+python -m src.run.8_pipeline_eval --slots oracle --titles_json polyvore_outfit_titles.json --selector cp \
+    --selector_checkpoint checkpoints/compatibility_clip_seed42/epoch_44.pth --judge_checkpoint $JUDGE --out_name check_oracle_cp
+
+# 10. Demo
+python -m src.run.9_demo --request "a vintage casual look for an autumn date, with a brown jacket" \
+    --selector_checkpoint checkpoints/textcond_v1/best.pth --save results/demo/autumn_date.png
 ```
+
+`final_pipeline_colab.ipynb` runs steps 9-10 for every row of the final tables.
 
 Add `--demo` to the training and test scripts for a quick smoke test on 3 batches.
 
