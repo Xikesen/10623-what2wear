@@ -110,6 +110,19 @@ On 500 validation requests (the system samples at T = 0.7):
 
 A data-source ablation (three LoRA runs on the same 8,850 outfits, one request source each) shows that plan structure barely depends on the source, but a planner trained on outfit titles keeps only about half of the items a request names, because titles rarely name items. Known limits: requests that name several items, formal occasions (Polyvore outfits are young and casual), and a few product names that survive cleaning. Retrieval metrics for B2 and the planner (plans -> FashionCLIP -> Recall@10, judge compatibility) are next.
 
+## Final evaluation (Dec 2026)
+
+Four pipelines (B1, B2, B3, Ours) on 2,000 test requests with the cleaned catalog, plus a human
+evaluation with 3 raters. Pipelines, metric definitions and how to rerun:
+[Results/final_eval/README.md](Results/final_eval/README.md). Notebook: `final_eval_colab.ipynb`.
+
+|      |   judge compat. |   CLIP score |   validity (%) |   diversity |   off-target (%) |   latency (s) |   human win rate |   human rank |   fits request (%) |
+|:-----|----------------:|-------------:|---------------:|------------:|-----------------:|--------------:|-----------------:|-------------:|-------------------:|
+| B1   |           0.438 |        0.27  |            100 |       0.369 |            87.85 |         0.002 |            0.268 |        3.197 |             61.333 |
+| B2   |           0.175 |        0.192 |            100 |       0.24  |            19.7  |         0.182 |            0.537 |        2.39  |             90.667 |
+| B3   |           0.597 |        0.194 |            100 |       0.092 |            11.6  |         0.215 |            0.587 |        2.24  |             97.333 |
+| Ours |           0.49  |        0.2   |            100 |       0.078 |            12.55 |         0.222 |            0.609 |        2.173 |             96     |
+
 ## Repository layout
 
 ```

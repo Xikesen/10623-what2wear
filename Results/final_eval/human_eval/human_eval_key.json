@@ -1,0 +1,1102 @@
+{
+ "systems": [
+  "B1",
+  "B2",
+  "B3",
+  "B2_CP",
+  "Full"
+ ],
+ "version": "v1",
+ "queries": {
+  "h004": {
+   "category": "daily",
+   "category_zh": "日常",
+   "request": "What should I wear for a grocery run to the supermarket?",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h005": {
+   "category": "daily",
+   "category_zh": "日常",
+   "request": "An outfit for walking the dog in the park",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h029": {
+   "category": "daily",
+   "category_zh": "日常",
+   "request": "I'm spending all day at a theme park and need to stay comfortable without looking sloppy.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h077": {
+   "category": "daily",
+   "category_zh": "日常",
+   "request": "What should I wear to a museum on a Sunday afternoon?",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h079": {
+   "category": "daily",
+   "category_zh": "日常",
+   "request": "Create a comfortable outfit for working from home.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h086": {
+   "category": "daily",
+   "category_zh": "日常",
+   "request": "Help me dress for a picnic in the park.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h094": {
+   "category": "daily",
+   "category_zh": "日常",
+   "request": "Give me a relaxed outfit for running errands on the weekend.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h143": {
+   "category": "daily",
+   "category_zh": "日常",
+   "request": "A long day of sightseeing on foot, mostly cobblestones",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h008": {
+   "category": "formal",
+   "category_zh": "正式/面试",
+   "request": "I have an important job interview. What should I wear?",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h010": {
+   "category": "formal",
+   "category_zh": "正式/面试",
+   "request": "I have an important business partnership meeting coming up and want a mature, professional outfit.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h015": {
+   "category": "formal",
+   "category_zh": "正式/面试",
+   "request": "I'm attending an important dinner party. What should I wear?",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h041": {
+   "category": "formal",
+   "category_zh": "正式/面试",
+   "request": "My first lab session as a TA is next week. I'd like to look capable but not overdressed.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h071": {
+   "category": "formal",
+   "category_zh": "正式/面试",
+   "request": "Help me dress for a job interview at a tech company.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h084": {
+   "category": "formal",
+   "category_zh": "正式/面试",
+   "request": "I need an outfit for a presentation at an academic conference.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP",
+     "Full"
+    ]
+   }
+  },
+  "h103": {
+   "category": "formal",
+   "category_zh": "正式/面试",
+   "request": "Thesis defense next month. I want to look confident, not stiff.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h117": {
+   "category": "formal",
+   "category_zh": "正式/面试",
+   "request": "I'm the maid of honor at my sister's wedding. What should I wear?",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h124": {
+   "category": "formal",
+   "category_zh": "正式/面试",
+   "request": "A black-tie gala",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h001": {
+   "category": "weather",
+   "category_zh": "天气/季节",
+   "request": "Winter campus outfit",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h019": {
+   "category": "weather",
+   "category_zh": "天气/季节",
+   "request": "Rooftop drinks on a summer evening. Help me look effortless.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP",
+     "Full"
+    ]
+   }
+  },
+  "h059": {
+   "category": "weather",
+   "category_zh": "天气/季节",
+   "request": "Help me put together an outfit for a winter weekend in a small mountain town.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h060": {
+   "category": "weather",
+   "category_zh": "天气/季节",
+   "request": "What should I wear to class in winter?",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h066": {
+   "category": "weather",
+   "category_zh": "天气/季节",
+   "request": "Put together a casual outfit for a rainy day in London.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h082": {
+   "category": "weather",
+   "category_zh": "天气/季节",
+   "request": "What should I wear for a summer vacation in Thailand?",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h093": {
+   "category": "weather",
+   "category_zh": "天气/季节",
+   "request": "What should I wear when it's cold in the morning but warm in the afternoon?",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h137": {
+   "category": "weather",
+   "category_zh": "天气/季节",
+   "request": "Cherry blossom walk in spring",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h017": {
+   "category": "anchor",
+   "category_zh": "指定单品",
+   "request": "How do I style a white button-down for the weekend?",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h020": {
+   "category": "anchor",
+   "category_zh": "指定单品",
+   "request": "Build an outfit around wide-leg trousers.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h023": {
+   "category": "anchor",
+   "category_zh": "指定单品",
+   "request": "Black ankle boots, but not the usual jeans-and-sweater combo",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h035": {
+   "category": "anchor",
+   "category_zh": "指定单品",
+   "request": "Which tops go best with high-waisted jeans?",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h038": {
+   "category": "anchor",
+   "category_zh": "指定单品",
+   "request": "A travel-day outfit built around a crossbody bag",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h076": {
+   "category": "anchor",
+   "category_zh": "指定单品",
+   "request": "Help me style a pair of white sneakers for a casual date.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h113": {
+   "category": "anchor",
+   "category_zh": "指定单品",
+   "request": "I carry a big tote with my laptop every day. Build an outfit around it.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h125": {
+   "category": "anchor",
+   "category_zh": "指定单品",
+   "request": "How do I dress up a graphic tee?",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h026": {
+   "category": "style",
+   "category_zh": "风格",
+   "request": "Give me something 1920s-inspired.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h031": {
+   "category": "style",
+   "category_zh": "风格",
+   "request": "Grunge, but something I could actually wear every day",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h052": {
+   "category": "style",
+   "category_zh": "风格",
+   "request": "Help me put together an old-money style outfit.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h062": {
+   "category": "style",
+   "category_zh": "风格",
+   "request": "Give me a minimalist Scandinavian-style outfit.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h063": {
+   "category": "style",
+   "category_zh": "风格",
+   "request": "Help me dress like a college student in the 1990s.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h081": {
+   "category": "style",
+   "category_zh": "风格",
+   "request": "Help me put together a gender-neutral streetwear outfit.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h092": {
+   "category": "style",
+   "category_zh": "风格",
+   "request": "Help me create an outfit inspired by dark academia.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h119": {
+   "category": "style",
+   "category_zh": "风格",
+   "request": "Sporty but still feminine",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h126": {
+   "category": "style",
+   "category_zh": "风格",
+   "request": "Edgy without going full punk",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h009": {
+   "category": "color",
+   "category_zh": "颜色",
+   "request": "I want a chill outfit in shades of green.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h036": {
+   "category": "color",
+   "category_zh": "颜色",
+   "request": "I want burgundy and cream together.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h039": {
+   "category": "color",
+   "category_zh": "颜色",
+   "request": "A pop of red in an otherwise neutral outfit",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h070": {
+   "category": "color",
+   "category_zh": "颜色",
+   "request": "I want an all-black outfit that doesn't look boring.",
+   "outfits": {
+    "o0": [
+     "B1",
+     "B2"
+    ],
+    "o1": [
+     "B3"
+    ],
+    "o2": [
+     "B2_CP",
+     "Full"
+    ]
+   }
+  },
+  "h099": {
+   "category": "color",
+   "category_zh": "颜色",
+   "request": "Create a monochromatic outfit in different shades of blue.",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h108": {
+   "category": "color",
+   "category_zh": "颜色",
+   "request": "Camel from head to toe",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h129": {
+   "category": "color",
+   "category_zh": "颜色",
+   "request": "Breezy coastal look in white and pale blue",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP"
+    ],
+    "o4": [
+     "Full"
+    ]
+   }
+  },
+  "h141": {
+   "category": "color",
+   "category_zh": "颜色",
+   "request": "A tonal outfit in olive and khaki",
+   "outfits": {
+    "o0": [
+     "B1"
+    ],
+    "o1": [
+     "B2"
+    ],
+    "o2": [
+     "B3"
+    ],
+    "o3": [
+     "B2_CP",
+     "Full"
+    ]
+   }
+  }
+ }
+}

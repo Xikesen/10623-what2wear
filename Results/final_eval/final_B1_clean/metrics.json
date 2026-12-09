@@ -1,0 +1,100 @@
+{
+  "system": "B1_clean",
+  "metrics": {
+    "all": {
+      "judge_compat": 0.4383,
+      "clip_score": 0.2698,
+      "valid_pct": 100.0,
+      "clash_pct": 0.0,
+      "diversity": 0.3692,
+      "n_slots": 4.0,
+      "anchor_slot_filled": 53.0612,
+      "sec_per_query": 0.0018,
+      "n": 2000
+    },
+    "source=human": {
+      "judge_compat": 0.3799,
+      "clip_score": 0.2615,
+      "valid_pct": 100.0,
+      "clash_pct": 0.0,
+      "diversity": 0.3976,
+      "n_slots": 4.0,
+      "anchor_slot_filled": 53.0612,
+      "sec_per_query": 0.0019,
+      "n": 150
+    },
+    "source=llm": {
+      "judge_compat": 0.4431,
+      "clip_score": 0.2705,
+      "valid_pct": 100.0,
+      "clash_pct": 0.0,
+      "diversity": 0.3669,
+      "n_slots": 4.0,
+      "sec_per_query": 0.0018,
+      "n": 1850
+    },
+    "kind=anchor": {
+      "judge_compat": 0.3642,
+      "clip_score": 0.2691,
+      "valid_pct": 100.0,
+      "clash_pct": 0.0,
+      "diversity": 0.3545,
+      "n_slots": 4.0,
+      "anchor_slot_filled": 53.0612,
+      "sec_per_query": 0.0018,
+      "n": 666
+    },
+    "kind=occasion": {
+      "judge_compat": 0.4172,
+      "clip_score": 0.2596,
+      "valid_pct": 100.0,
+      "clash_pct": 0.0,
+      "diversity": 0.3997,
+      "n_slots": 4.0,
+      "sec_per_query": 0.0018,
+      "n": 664
+    },
+    "kind=style": {
+      "judge_compat": 0.5331,
+      "clip_score": 0.2806,
+      "valid_pct": 100.0,
+      "clash_pct": 0.0,
+      "diversity": 0.3537,
+      "n_slots": 4.0,
+      "sec_per_query": 0.0018,
+      "n": 670
+    },
+    "level=strict": {
+      "judge_compat": 0.4431,
+      "clip_score": 0.2705,
+      "valid_pct": 100.0,
+      "clash_pct": 0.0,
+      "diversity": 0.3669,
+      "n_slots": 4.0,
+      "sec_per_query": 0.0018,
+      "n": 1850
+    }
+  },
+  "config": {
+    "name": "B1_clean",
+    "queries_jsonl": "/content/drive/MyDrive/10623/What2Wear_Project/midway_outputs/ziyue_outputs/test_2000_v2.jsonl.gz",
+    "slots": "fixed",
+    "fixed_slots": "tops,bottoms,shoes,bags",
+    "text": "request",
+    "plans_jsonl": null,
+    "selector": "none",
+    "selector_checkpoint": null,
+    "judge_checkpoint": "/content/drive/MyDrive/10623/What2Wear_Project/midway_outputs/ziyue_outputs/checkpoints/compatibility_clip_judge_seed7/epoch_46.pth",
+    "polyvore_dir": "./datasets/polyvore",
+    "polyvore_type": "nondisjoint",
+    "clip_name": "patrickjohncyh/fashion-clip",
+    "M": 3,
+    "K": 10,
+    "N": 10,
+    "N_small": 3,
+    "max_combos": 2000,
+    "exclude_items": "/content/drive/MyDrive/10623/What2Wear_Project/polyvore/catalog_audit/exclude_items.json",
+    "beam": 20,
+    "limit": null
+  }
+}

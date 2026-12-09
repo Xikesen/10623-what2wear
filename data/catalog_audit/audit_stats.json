@@ -1,0 +1,95 @@
+{
+  "thresholds": {
+    "t_nonproduct": 0.5,
+    "t_label": 0.02,
+    "t_other": 0.6
+  },
+  "id_mapping_check": {
+    "n": 128,
+    "cos_matched_mean": 1.0,
+    "cos_matched_min": 0.9999998807907104,
+    "cos_shuffled_mean": 0.4121195673942566
+  },
+  "catalog_size": 47854,
+  "n_flagged": 2227,
+  "per_category": {
+    "accessories": {
+      "total": 1254,
+      "non_product": 60,
+      "wrong_category": 354,
+      "flag_rate": 0.3301
+    },
+    "all-body": {
+      "total": 3254,
+      "non_product": 132,
+      "wrong_category": 104,
+      "flag_rate": 0.0725
+    },
+    "bags": {
+      "total": 7783,
+      "non_product": 41,
+      "wrong_category": 23,
+      "flag_rate": 0.0082
+    },
+    "bottoms": {
+      "total": 5480,
+      "non_product": 78,
+      "wrong_category": 32,
+      "flag_rate": 0.0201
+    },
+    "hats": {
+      "total": 1194,
+      "non_product": 7,
+      "wrong_category": 1,
+      "flag_rate": 0.0067
+    },
+    "jewellery": {
+      "total": 7937,
+      "non_product": 33,
+      "wrong_category": 623,
+      "flag_rate": 0.0827
+    },
+    "outerwear": {
+      "total": 3212,
+      "non_product": 29,
+      "wrong_category": 86,
+      "flag_rate": 0.0358
+    },
+    "scarves": {
+      "total": 844,
+      "non_product": 63,
+      "wrong_category": 164,
+      "flag_rate": 0.269
+    },
+    "shoes": {
+      "total": 8551,
+      "non_product": 23,
+      "wrong_category": 11,
+      "flag_rate": 0.004
+    },
+    "sunglasses": {
+      "total": 2202,
+      "non_product": 5,
+      "wrong_category": 5,
+      "flag_rate": 0.0045
+    },
+    "tops": {
+      "total": 6143,
+      "non_product": 143,
+      "wrong_category": 210,
+      "flag_rate": 0.0575
+    }
+  },
+  "nonproduct_reason_counts": {
+    "street_style": 80,
+    "person": 179,
+    "beauty": 35,
+    "model_shot": 235,
+    "money": 13,
+    "text": 31,
+    "food": 11,
+    "interior": 8,
+    "scenery": 16,
+    "collage": 6
+  }
+}

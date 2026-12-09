@@ -1,0 +1,22 @@
+{
+  "split": "test",
+  "n_outfits": 9908,
+  "cp_no_request": {
+    "auc_all": 0.6838155250142244,
+    "auc_compat": 0.8705925407980306,
+    "auc_rel": 0.4970385092304184,
+    "acc@0.5": 0.6444960301439914,
+    "n_pairs": 9908,
+    "score": 0.6838155250142245
+  },
+  "cp_checkpoint": "/content/outfit-transformer/checkpoints/compatibility_clip_seed42/epoch_44.pth",
+  "text_conditioned": {
+    "auc_all": 0.8126582636558315,
+    "auc_compat": 0.8539539439060593,
+    "auc_rel": 0.7713625834056037,
+    "acc@0.5": 0.6949266585923832,
+    "n_pairs": 9908,
+    "score": 0.8126582636558315
+  },
+  "checkpoint": "/content/drive/MyDrive/10623/midway_outputs/ziyue_outputs/checkpoints/textcond_v1/best.pth"
+}
