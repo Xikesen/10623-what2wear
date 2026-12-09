@@ -10,11 +10,18 @@ Before training it scores the validation pairs with the unconditioned CP model
 (the warm start without request token): its relevance AUC should be ~0.5,
 which is the baseline the request token has to beat.
 
+Data: either Polyvore titles (--titles_json, v1) or request-outfit pair files from
+data/pairs (--train_jsonl / --valid_jsonl, e.g. the LLM-written requests, v2).
+
 Usage (from the repository root):
   python -m src.run.6_train_textcond \
       --cp_checkpoint checkpoints/compatibility_clip_seed42/epoch_44.pth \
       --titles_json polyvore_outfit_titles.json --n_epochs 10 --project_name v1 \
       --backup_dir "/content/drive/MyDrive/10623/midway_outputs/ziyue_outputs/checkpoints/textcond_v1"
+v2 (LLM-written requests, negatives as in data/pairs/llm/README):
+  python -m src.run.6_train_textcond --cp_checkpoint <epoch_44.pth> \
+      --train_jsonl data/pairs/llm/pairs_llm_train.jsonl.gz --valid_jsonl data/pairs/llm/pairs_llm_valid.jsonl.gz \
+      --max_swap 2 --max_sim 0.75 --n_epochs 10 --project_name v2_llm --backup_dir <Drive dir>
 Ablations: --no_rel_neg (no relevance negatives), --freeze_backbone (train only the request token).
 """
 import json
@@ -31,8 +38,8 @@ import torch
 from ..data.datasets import polyvore
 from ..models.text_cond_outfit_transformer import NEW_PARAMS, load_textcond
 from ..textcond.common import ItemTable, encode_texts, load_titles, score_sets
-from ..textcond.pairs import (build_pairs, fixed_eval_set, load_extra_requests,
-                              make_examples, pair_metrics)
+from ..textcond.pairs import (build_pairs, fixed_eval_set, load_extra_requests, load_jsonl_pairs,
+                              make_examples, pair_metrics, pair_metrics_by_kind)
 from ..utils.loss import FocalLoss
 from ..utils.utils import seed_everything
 
@@ -44,7 +51,11 @@ LOGS_DIR = SRC_DIR / 'logs'
 def parse_args():
     p = ArgumentParser()
     p.add_argument('--cp_checkpoint', type=str, required=True, help='replicated CP model (warm start)')
-    p.add_argument('--titles_json', type=str, required=True)
+    p.add_argument('--titles_json', type=str, default=None, help='Polyvore titles (v1 data)')
+    p.add_argument('--train_jsonl', type=str, default=None, help='pair file from data/pairs (replaces titles for training)')
+    p.add_argument('--valid_jsonl', type=str, default=None, help='pair file from data/pairs for validation')
+    p.add_argument('--max_swap', type=int, default=None, help='compatibility negatives swap 1..max_swap items (default: 1..all)')
+    p.add_argument('--max_sim', type=float, default=1.0, help='relevance negatives need request cosine < max_sim (1.0 = off)')
     p.add_argument('--extra_requests_json', type=str, default=None,
                    help='optional {set_id: [request, ...]} used as extra training requests')
     p.add_argument('--polyvore_dir', type=str, default='./datasets/polyvore')
@@ -60,7 +71,7 @@ def parse_args():
     p.add_argument('--no_rel_neg', action='store_true', help='ablation: compatibility negatives only')
     p.add_argument('--freeze_backbone', action='store_true', help='ablation: train only the request token')
     p.add_argument('--max_items', type=int, default=16)
-    p.add_argument('--max_valid', type=int, default=5000, help='outfits in the fixed validation set')
+    p.add_argument('--max_valid', type=int, default=10000, help='max pairs in the fixed validation set')
     p.add_argument('--seed', type=int, default=42)
     p.add_argument('--project_name', type=str, default='v1')
     p.add_argument('--backup_dir', type=str, default=None, help='copy best.pth and logs here (e.g. Drive)')
@@ -80,12 +91,20 @@ class Log:
 
 
 @torch.no_grad()
-def evaluate(model, table, text_emb, ev, use_request=True, batch=4096):
+def evaluate(model, table, text_emb, ev, req_kinds=None, use_request=True, batch=4096):
+    """Pairwise AUCs on the fixed validation set; with req_kinds also per request kind.
+    The flat keys (score, auc_rel, ...) are the overall numbers."""
     model.eval()
-    t, idx, y, kinds = ev
+    t, idx, y, kinds, pids = ev
     req = text_emb[t.to(text_emb.device)] if use_request else None
     s = score_sets(model, table.emb, idx, req, chunk=batch).float().cpu().numpy()
-    return pair_metrics(s, kinds.numpy())
+    if req_kinds is None:
+        return pair_metrics(s, kinds.numpy())
+    by = pair_metrics_by_kind(s, kinds.numpy(), req_kinds[pids])
+    out = dict(by['all'])
+    out['by_kind'] = {k: {m: round(v, 4) for m, v in d.items() if m in ('auc_rel', 'auc_compat', 'score')}
+                      for k, d in by.items() if k != 'all'}
+    return out
 
 
 def main(args):
@@ -103,23 +122,35 @@ def main(args):
     # ---- data
     t0 = time.time()
     table = ItemTable(polyvore.load_embedding_dict(args.polyvore_dir), device)
-    titles = load_titles(args.titles_json)
-    extra = load_extra_requests(args.extra_requests_json)
-    train = build_pairs('train', args.polyvore_type, table, titles, extra)
-    valid = build_pairs('valid', args.polyvore_type, table, titles)
+    titles = load_titles(args.titles_json) if args.titles_json else None
+    if args.train_jsonl:
+        train = load_jsonl_pairs(args.train_jsonl, table, args.max_items)
+    else:
+        assert titles is not None, 'give --titles_json or --train_jsonl'
+        train = build_pairs('train', args.polyvore_type, table, titles, load_extra_requests(args.extra_requests_json))
+    if args.valid_jsonl:
+        valid = load_jsonl_pairs(args.valid_jsonl, table, args.max_items)
+    else:
+        assert titles is not None, 'give --titles_json or --valid_jsonl'
+        valid = build_pairs('valid', args.polyvore_type, table, titles)
     log(f'train: {len(train.pair_text)} pairs / {len(train.outfits)} outfits / {len(train.texts)} requests; '
-        f'valid: {len(valid.outfits)} outfits; data {time.time() - t0:.0f}s')
+        f'valid: {len(valid.pair_text)} pairs / {len(valid.outfits)} outfits; data {time.time() - t0:.0f}s')
 
     t0 = time.time()
     train_text = encode_texts(train.texts, args.clip_name, device)
     valid_text = encode_texts(valid.texts, args.clip_name, device)
     log(f'encoded requests in {time.time() - t0:.0f}s')
-    ev = fixed_eval_set(valid, table, seed=0, max_items=args.max_items, max_outfits=args.max_valid)
+    train_q = train_text.float().cpu().numpy()
+    valid_q = valid_text.float().cpu().numpy()
+    ev = fixed_eval_set(valid, table, seed=0, max_items=args.max_items, max_outfits=args.max_valid,
+                        all_pairs=args.valid_jsonl is not None, max_swap=args.max_swap,
+                        q=valid_q, max_sim=args.max_sim)
+    valid_kinds = valid.pair_kind if args.valid_jsonl else None
 
     # ---- model
     model = load_textcond(cp_checkpoint=args.cp_checkpoint, device=device)
-    base = evaluate(model, table, valid_text, ev, use_request=False)
-    warm = evaluate(model, table, valid_text, ev, use_request=True)
+    base = evaluate(model, table, valid_text, ev, valid_kinds, use_request=False)
+    warm = evaluate(model, table, valid_text, ev, valid_kinds, use_request=True)
     log(f'valid, CP model without request (baseline): {base}')
     log(f'valid, warm start with request token:       {warm}')
 
@@ -163,7 +194,8 @@ def main(args):
         for step in range(steps):
             pair_ids = rng.integers(len(train.pair_text), size=args.batch_size)
             kinds = rng.choice(3, size=args.batch_size, p=probs)
-            t, idx, y = make_examples(train, pair_ids, kinds, rng, table, args.max_items)
+            t, idx, y = make_examples(train, pair_ids, kinds, rng, table, args.max_items,
+                                      args.max_swap, train_q, args.max_sim)
             y = y.to(device)
             pred = score_sets(model, table.emb, idx, train_text[t.to(device)], chunk=args.batch_size)
             loss = loss_fn(y_prob=pred, y_true=y)
@@ -180,7 +212,7 @@ def main(args):
                     f'loss {run_loss / k:.4f} acc {run_acc / k:.3f} lr {scheduler.get_last_lr()[-1]:.2e}')
                 run_loss, run_acc = 0.0, 0.0
 
-        val = evaluate(model, table, valid_text, ev, use_request=True)
+        val = evaluate(model, table, valid_text, ev, valid_kinds, use_request=True)
         history.append({'epoch': epoch, 'valid': val, 'seconds': time.time() - t0})
         log(f'epoch {epoch} --> valid {val} ({time.time() - t0:.0f}s)')
 

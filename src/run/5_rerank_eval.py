@@ -1,8 +1,11 @@
 """Main comparison on the test split: B1, B3 and the text-conditioned selector.
 
-Same query set, catalog, oracle slots and metrics as 4_baseline_b1.py (same
-seed -> same 2,000 test titles), but every system is graded by an independent
-judge (--judge_checkpoint, e.g. the seed-7 CP model) that none of them uses.
+Queries: --queries_jsonl (e.g. data/pairs/title/pairs_title_test.jsonl.gz, the
+team's shared test queries: one request and its cleaned ground-truth outfit per
+line) or, without it, the usable Polyvore titles of the test split as in
+4_baseline_b1.py. n_queries of them are sampled with a fixed seed, so every
+selector sees the same queries. Every system is graded by an independent judge
+(--judge_checkpoint, e.g. the seed-7 CP model) that none of them uses.
 
   --selector none      B1: the rank-m item of every slot's FashionCLIP ranking
   --selector cp        B3: top-N pools per slot, the unconditioned CP model picks
@@ -57,7 +60,8 @@ def parse_args():
     p.add_argument('--selector', choices=['none', 'cp', 'textcond'], required=True)
     p.add_argument('--selector_checkpoint', type=str, default=None)
     p.add_argument('--judge_checkpoint', type=str, required=True)
-    p.add_argument('--titles_json', type=str, required=True)
+    p.add_argument('--titles_json', type=str, default=None)
+    p.add_argument('--queries_jsonl', type=str, default=None)
     p.add_argument('--polyvore_dir', type=str, default='./datasets/polyvore')
     p.add_argument('--polyvore_type', type=str, default='nondisjoint')
     p.add_argument('--clip_name', type=str, default='patrickjohncyh/fashion-clip')
@@ -106,14 +110,23 @@ def main(args):
 
     # Test outfits with a usable title (same order and sampling as 4_baseline_b1.py)
     from datasets import load_dataset
-    titles = load_titles(args.titles_json)
     test = load_dataset('owj0421/polyvore-outfits', f'{args.polyvore_type}_default', split='test')
     outfits = []
-    for row in test:
-        t = get_title(titles.get(row['set_id'], ''))
-        if usable(t):
-            outfits.append((row['set_id'], t, [it['item_id'] for it in row['items']]))
-    print(f'{len(outfits)}/{len(test)} test outfits have a usable title')
+    if args.queries_jsonl:
+        import gzip
+        opener = gzip.open if args.queries_jsonl.endswith('.gz') else open
+        with opener(args.queries_jsonl, 'rt') as f:
+            for line in f:
+                p = json.loads(line)
+                outfits.append((str(p['set_id']), p['request'].strip(), list(p['items'].values())))
+        print(f'{len(outfits)} queries from {args.queries_jsonl}')
+    else:
+        titles = load_titles(args.titles_json)
+        for row in test:
+            t = get_title(titles.get(row['set_id'], ''))
+            if usable(t):
+                outfits.append((row['set_id'], t, [it['item_id'] for it in row['items']]))
+        print(f'{len(outfits)}/{len(test)} test outfits have a usable title')
 
     # Catalog: all test items, grouped by category
     table = ItemTable(polyvore.load_embedding_dict(args.polyvore_dir), device)
@@ -220,7 +233,8 @@ def main(args):
                    'selector_checkpoint': args.selector_checkpoint,
                    'judge_checkpoint': args.judge_checkpoint,
                    'M': args.M, 'K': args.K, 'N': args.N, 'N_small': args.N_small,
-                   'max_combos': args.max_combos, 'beam': args.beam, 'seed': args.seed})
+                   'max_combos': args.max_combos, 'beam': args.beam, 'seed': args.seed,
+                   'queries': args.queries_jsonl or 'polyvore test titles'})
     print(json.dumps(result, indent=2))
     out = RESULT_DIR / out_name
     os.makedirs(out, exist_ok=True)

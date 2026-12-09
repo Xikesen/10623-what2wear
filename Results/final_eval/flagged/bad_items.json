@@ -1,0 +1,2606 @@
+[
+ {
+  "item_id": 62580048,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 196165817,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "shoes"
+ },
+ {
+  "item_id": 206550060,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 191926285,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 203545957,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "hats"
+ },
+ {
+  "item_id": 207089967,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 180248501,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "shoes"
+ },
+ {
+  "item_id": 134899362,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 181402724,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 200711519,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 83876128,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 212750889,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "text"
+ },
+ {
+  "item_id": 191087745,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 128374724,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 72178306,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 144956403,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "sunglasses"
+ },
+ {
+  "item_id": 206679792,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 212158304,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 119667886,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 205990411,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 183016809,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "food"
+ },
+ {
+  "item_id": 183209063,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 138159159,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 175270505,
+  "category": "shoes",
+  "flag": "wrong_category",
+  "looks_like": "bags"
+ },
+ {
+  "item_id": 213623984,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 203919887,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bottoms"
+ },
+ {
+  "item_id": 128019516,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "tops"
+ },
+ {
+  "item_id": 193085835,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 165429480,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 210822767,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 88970131,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "money"
+ },
+ {
+  "item_id": 182590667,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 215429431,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 151994690,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 212233033,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 195646232,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 40673076,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 191310312,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 186903172,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 137765568,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 189589377,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "tops"
+ },
+ {
+  "item_id": 134116166,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 178382319,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "hats"
+ },
+ {
+  "item_id": 132643037,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 173528317,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 155647448,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 158835496,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "jewellery"
+ },
+ {
+  "item_id": 209800127,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 209869747,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 197106849,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 197325337,
+  "category": "shoes",
+  "flag": "wrong_category",
+  "looks_like": "sunglasses"
+ },
+ {
+  "item_id": 153937362,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 158972919,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "shoes"
+ },
+ {
+  "item_id": 144643714,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 202206867,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 152427696,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 135791226,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 198695934,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 122493622,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 204975051,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 189495317,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 187943249,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 210270648,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 203770437,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 197009229,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 197019596,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 164117522,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 180485062,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "sunglasses"
+ },
+ {
+  "item_id": 143532741,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 214408824,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 57375479,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 187901325,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 28153439,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 109594001,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 208065040,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 200786101,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 180738416,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 9397925,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 183696920,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 161422135,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "tops"
+ },
+ {
+  "item_id": 140650747,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 195544151,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 47195839,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 213402499,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 124467859,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 108386607,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 119668009,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 140959606,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 154617569,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 61436018,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 131228348,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 120405365,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 183892593,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 212612846,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 211150615,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 83202795,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 203948101,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 144816081,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 196351974,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 82745740,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 205877601,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "food"
+ },
+ {
+  "item_id": 72745044,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 199969317,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 89186188,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 80881311,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 139739495,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 211503728,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 60632598,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "shoes"
+ },
+ {
+  "item_id": 49534879,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 189495326,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 179656171,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 162391436,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 147645609,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 84724380,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bags"
+ },
+ {
+  "item_id": 183400652,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "collage"
+ },
+ {
+  "item_id": 208329186,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 152944344,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 208108578,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 139940939,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "tops"
+ },
+ {
+  "item_id": 169946676,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "text"
+ },
+ {
+  "item_id": 201926008,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 187226111,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 209732262,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "money"
+ },
+ {
+  "item_id": 167747978,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "sunglasses"
+ },
+ {
+  "item_id": 164441869,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 211582251,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bottoms"
+ },
+ {
+  "item_id": 132268852,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 169089193,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 168426965,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 68842695,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 59227648,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 116721982,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 62432642,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 182718073,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 140864003,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "sunglasses"
+ },
+ {
+  "item_id": 200873877,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 204665987,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bottoms"
+ },
+ {
+  "item_id": 136896372,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 148359175,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 112758547,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 212060590,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "hats"
+ },
+ {
+  "item_id": 207856359,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "sunglasses"
+ },
+ {
+  "item_id": 195857104,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 75577193,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 203179180,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 71014572,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 205691243,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "text"
+ },
+ {
+  "item_id": 144784799,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 206128606,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "jewellery"
+ },
+ {
+  "item_id": 123404416,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 210379929,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 171170309,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 149781297,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 66722697,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 185940692,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 185477181,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 201962638,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "interior"
+ },
+ {
+  "item_id": 169276773,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "text"
+ },
+ {
+  "item_id": 201456235,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "shoes"
+ },
+ {
+  "item_id": 132787787,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 213041265,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "text"
+ },
+ {
+  "item_id": 196288288,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 187765808,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 189510748,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "tops"
+ },
+ {
+  "item_id": 213360918,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 160367312,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 211059637,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "shoes"
+ },
+ {
+  "item_id": 157907380,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "tops"
+ },
+ {
+  "item_id": 199632999,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 49937730,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "money"
+ },
+ {
+  "item_id": 188660340,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 180655129,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 208931749,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 146949777,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 161705611,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 160410476,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 183726881,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 118479547,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 135801925,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 204672821,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 166490031,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "interior"
+ },
+ {
+  "item_id": 86544399,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 186908385,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 157871354,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 135901129,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 94084102,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 146241376,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "food"
+ },
+ {
+  "item_id": 171691128,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 202677147,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 206142279,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "food"
+ },
+ {
+  "item_id": 192427572,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 213668304,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 195662530,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 182318096,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 145417747,
+  "category": "shoes",
+  "flag": "wrong_category",
+  "looks_like": "hats"
+ },
+ {
+  "item_id": 154898455,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 212876387,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 211385055,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 195299793,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 209284766,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "hats"
+ },
+ {
+  "item_id": 145724394,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 116852560,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 182531072,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 213245739,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 116241444,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 179162860,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 69366514,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 22012837,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 152917989,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 134638516,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 151019867,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 171193076,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 180717765,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 184716831,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 96680341,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 125387139,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "text"
+ },
+ {
+  "item_id": 211244854,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 191097649,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 200023363,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 190952710,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 182550678,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 201071472,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 196637897,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 124642428,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 210389675,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 193544496,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 150927274,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bags"
+ },
+ {
+  "item_id": 111153836,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 75314656,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 211739211,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 196209584,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 140244590,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 192265975,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 212027471,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bottoms"
+ },
+ {
+  "item_id": 179552477,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 207106185,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 132762237,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 135031243,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 159124588,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 199881816,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 136781615,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "text"
+ },
+ {
+  "item_id": 197165625,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "shoes"
+ },
+ {
+  "item_id": 42368024,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 187106003,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 211773502,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "text"
+ },
+ {
+  "item_id": 153271299,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 133472035,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 203903846,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 170102477,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 139895721,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bottoms"
+ },
+ {
+  "item_id": 191403585,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 199713847,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 118082728,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 155432541,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 138943225,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 190420564,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 189159679,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 132478415,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "food"
+ },
+ {
+  "item_id": 212655523,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 207466665,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "text"
+ },
+ {
+  "item_id": 202771317,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 141484704,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "shoes"
+ },
+ {
+  "item_id": 80410478,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 187771259,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 145166377,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 58901240,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 195928539,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 116298881,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 202732779,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 161791018,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 192822466,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 174221432,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bottoms"
+ },
+ {
+  "item_id": 209950173,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 134367590,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 140359341,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bottoms"
+ },
+ {
+  "item_id": 190589536,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 210982823,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 130261260,
+  "category": "shoes",
+  "flag": "wrong_category",
+  "looks_like": "bags"
+ },
+ {
+  "item_id": 181703566,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "shoes"
+ },
+ {
+  "item_id": 146398523,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 195490351,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 215331150,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "bags"
+ },
+ {
+  "item_id": 141820491,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "text"
+ },
+ {
+  "item_id": 168228143,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 203064225,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 168040178,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 194111995,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 42545008,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 205273740,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 125536649,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 91831153,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 202147120,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 159239105,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 86520609,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 214274631,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 161135678,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 194201964,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 210723350,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "money"
+ },
+ {
+  "item_id": 138179482,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 145911808,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 149792278,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 202238076,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 67711854,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "money"
+ },
+ {
+  "item_id": 133307119,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 143808175,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 180889783,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 31407198,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 212223503,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "collage"
+ },
+ {
+  "item_id": 151019820,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 70241161,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 165048196,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "hats"
+ },
+ {
+  "item_id": 180243186,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 182208880,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "sunglasses"
+ },
+ {
+  "item_id": 215330585,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 162376529,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 151475234,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "text"
+ },
+ {
+  "item_id": 149773294,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 131693785,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 76278195,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bags"
+ },
+ {
+  "item_id": 198509216,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bags"
+ },
+ {
+  "item_id": 199268379,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bags"
+ },
+ {
+  "item_id": 92899142,
+  "category": "shoes",
+  "flag": "wrong_category",
+  "looks_like": "bags"
+ },
+ {
+  "item_id": 194895711,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 16514273,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 78842825,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 177602576,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 161979578,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 195083430,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 215506052,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bottoms"
+ },
+ {
+  "item_id": 153053684,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 193107839,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 82430018,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 210814768,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 139308174,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 52515116,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 211473179,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 193885618,
+  "category": "shoes",
+  "flag": "wrong_category",
+  "looks_like": "hats"
+ },
+ {
+  "item_id": 54233908,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 157921498,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "collage"
+ },
+ {
+  "item_id": 200767476,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 106011214,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 186047481,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 105418517,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 197493260,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "jewellery"
+ },
+ {
+  "item_id": 177588912,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 208642331,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "collage"
+ },
+ {
+  "item_id": 195740417,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "money"
+ },
+ {
+  "item_id": 205296559,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 143939291,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bags"
+ },
+ {
+  "item_id": 175770213,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 125290377,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 115720983,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 186607462,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 179443575,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "food"
+ },
+ {
+  "item_id": 105148143,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 204015512,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 144654528,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 187228491,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 135183080,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 144265011,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 175141957,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 37344001,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 194074768,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bottoms"
+ },
+ {
+  "item_id": 206282404,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 150802977,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 188386705,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 203063576,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 214718397,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 130691438,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 155899130,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "hats"
+ },
+ {
+  "item_id": 195509596,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 144224032,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 211154664,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 46210337,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 195586859,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "scenery"
+ },
+ {
+  "item_id": 201477069,
+  "category": "shoes",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 181814767,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 181671263,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 182372208,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 183951977,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 150173254,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "bottoms"
+ },
+ {
+  "item_id": 171223509,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 125542196,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 213769493,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 205170908,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 130781419,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 207794477,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bags"
+ },
+ {
+  "item_id": 83746292,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 173642362,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 190493430,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 209651998,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 181674270,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "tops"
+ },
+ {
+  "item_id": 195255206,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bottoms"
+ },
+ {
+  "item_id": 157549846,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 196908868,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 148435596,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 193656605,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 186599539,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 211742404,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 110600714,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 60778191,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 207470732,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 133611488,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 199966747,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bottoms"
+ },
+ {
+  "item_id": 202270895,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 209449565,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "tops"
+ },
+ {
+  "item_id": 181656602,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 140282807,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "scarves"
+ },
+ {
+  "item_id": 151941040,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 132258551,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 156837023,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 215014383,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 193491587,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 205635534,
+  "category": "bottoms",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 177049752,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 22012855,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 126707233,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 92203414,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 164019164,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 211574554,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 200289609,
+  "category": "shoes",
+  "flag": "wrong_category",
+  "looks_like": "hats"
+ },
+ {
+  "item_id": 207884966,
+  "category": "bags",
+  "flag": "wrong_category",
+  "looks_like": "sunglasses"
+ },
+ {
+  "item_id": 209732864,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "bags"
+ },
+ {
+  "item_id": 56387752,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 106704145,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "accessories"
+ },
+ {
+  "item_id": 165960528,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "street_style"
+ },
+ {
+  "item_id": 192993805,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "model_shot"
+ },
+ {
+  "item_id": 165310698,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ },
+ {
+  "item_id": 147642605,
+  "category": "tops",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 204306463,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "all-body"
+ },
+ {
+  "item_id": 191372614,
+  "category": "bottoms",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 174279833,
+  "category": "shoes",
+  "flag": "non_product",
+  "looks_like": "person"
+ },
+ {
+  "item_id": 192284201,
+  "category": "tops",
+  "flag": "wrong_category",
+  "looks_like": "outerwear"
+ },
+ {
+  "item_id": 174530040,
+  "category": "bags",
+  "flag": "non_product",
+  "looks_like": "beauty"
+ }
+]

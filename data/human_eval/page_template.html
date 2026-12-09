@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What2Wear 人工评分</title>
+<style>
+  :root { --ink:#1f2328; --muted:#656d76; --line:#d0d7de; --bg:#f6f8fa; --accent:#0b5cad; --warn:#b42318; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+         color:var(--ink); background:#fff; }
+  header { display:flex; align-items:center; gap:16px; padding:10px 20px; border-bottom:1px solid var(--line); background:var(--bg); }
+  header .title { font-weight:600; }
+  header .progress { margin-left:auto; color:var(--muted); font-size:14px; }
+  .bar { height:4px; background:var(--line); }
+  .bar > div { height:100%; background:var(--accent); width:0; transition:width .2s; }
+  main { max-width:1200px; margin:0 auto; padding:16px 20px 40px; }
+  .request { font-size:22px; line-height:1.35; margin:6px 0 16px; padding:12px 16px; border-left:4px solid var(--accent); background:var(--bg); }
+  .request small { display:block; font-size:13px; color:var(--muted); margin-bottom:4px; }
+  .grid { display:grid; gap:10px; align-items:stretch; }
+  .lab { font-size:13px; color:var(--muted); display:flex; align-items:center; justify-content:flex-end; padding-right:4px; }
+  .colhead { text-align:center; font-weight:600; padding:4px 0; }
+  .cell { border:1px solid var(--line); border-radius:6px; background:#fff; height:150px; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+  .cell img { max-width:100%; max-height:100%; object-fit:contain; }
+  .cell.empty { color:var(--muted); font-size:12px; background:var(--bg); }
+  .ctrl { border:1px solid var(--line); border-radius:6px; padding:8px; text-align:center; background:var(--bg); }
+  .ranks { display:flex; justify-content:center; gap:4px; flex-wrap:wrap; }
+  .ranks button { width:34px; height:34px; border:1px solid var(--line); border-radius:4px; background:#fff; font-size:15px; cursor:pointer; }
+  .ranks button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .flag { display:block; margin-top:8px; font-size:13px; cursor:pointer; user-select:none; }
+  .flag input { vertical-align:middle; }
+  .flag.on { color:var(--warn); font-weight:600; }
+  .nav { display:flex; gap:10px; justify-content:space-between; align-items:center; margin-top:18px; }
+  .btn { padding:9px 18px; border:1px solid var(--line); border-radius:6px; background:#fff; font-size:15px; cursor:pointer; }
+  .btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .btn:disabled { opacity:.45; cursor:not-allowed; }
+  .hint { color:var(--muted); font-size:13px; }
+  .box { max-width:760px; margin:30px auto; line-height:1.6; }
+  .box h1 { font-size:24px; }
+  .box li { margin-bottom:6px; }
+  input[type=text] { font-size:16px; padding:8px 10px; border:1px solid var(--line); border-radius:6px; width:260px; }
+  textarea { width:100%; height:160px; font-family:monospace; font-size:12px; }
+</style>
+</head>
+<body>
+<header>
+  <span class="title">What2Wear 人工评分</span>
+  <span class="hint" id="who"></span>
+  <span class="progress" id="progress"></span>
+</header>
+<div class="bar"><div id="bar"></div></div>
+<main id="app"></main>
+
+<script>
+const EVAL = __EVAL_DATA__;
+const SLOT_ZH = {'tops':'上衣','bottoms':'下装','all-body':'连衣裙/连体衣','outerwear':'外套','shoes':'鞋',
+  'bags':'包','hats':'帽子','scarves':'围巾','sunglasses':'墨镜','jewellery':'首饰','accessories':'配饰'};
+const LETTERS = 'ABCDEFGH';
+let rater = '', state = null, pos = 0, enteredAt = 0;
+
+function hash(s) { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+  t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function shuffled(arr, seedStr) { const a = arr.slice(), r = rng(hash(seedStr));
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+function storeKey() { return 'w2w_human_eval_' + EVAL.version + '_' + rater; }
+function save() { try { localStorage.setItem(storeKey(), JSON.stringify(state)); } catch (e) {} }
+function load() { try { const s = localStorage.getItem(storeKey()); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
+
+function newState() {
+  const qorder = shuffled(EVAL.queries.map(q => q.qid), rater + '|queries');
+  const colorder = {};
+  for (const q of EVAL.queries) colorder[q.qid] = shuffled(q.outfits.map(o => o.oid), rater + '|' + q.qid);
+  return { rater, version: EVAL.version, started: new Date().toISOString(), qorder, colorder, ratings: {} };
+}
+const qById = Object.fromEntries(EVAL.queries.map(q => [q.qid, q]));
+function nDone() { return state.qorder.filter(id => isComplete(id)).length; }
+function isComplete(qid) { const r = state.ratings[qid], q = qById[qid];
+  return r && q.outfits.every(o => Number.isInteger(r.ranks[o.oid])); }
+
+function updateHeader() {
+  document.getElementById('who').textContent = rater ? '评分人：' + rater : '';
+  const n = state ? nDone() : 0, N = EVAL.queries.length;
+  document.getElementById('progress').textContent = state ? `已完成 ${n} / ${N}` : '';
+  document.getElementById('bar').style.width = (100 * n / N) + '%';
+}
+
+function el(tag, attrs, ...kids) { const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) { if (k === 'class') e.className = v; else if (k.startsWith('on')) e[k] = v; else e.setAttribute(k, v); }
+  for (const k of kids) e.append(k); return e; }
+
+function showStart() {
+  const app = document.getElementById('app'); app.innerHTML = '';
+  const name = el('input', { type: 'text', placeholder: '你的名字（例如 Erica）' });
+  const go = el('button', { class: 'btn primary', onclick: () => {
+    const v = name.value.trim(); if (!v) { name.focus(); return; }
+    rater = v; state = load() || newState(); save();
+    pos = state.qorder.findIndex(id => !isComplete(id)); if (pos < 0) pos = state.qorder.length;
+    pos < state.qorder.length ? showQuery() : showEnd(); } }, '开始 / 继续');
+  name.onkeydown = e => { if (e.key === 'Enter') go.click(); };
+  app.append(el('div', { class: 'box' },
+    el('h1', {}, '搭配评分说明'),
+    el('ol', {},
+      el('li', {}, `一共 ${EVAL.queries.length} 屏。每屏有一条用户请求，以及几套搭配（每套从上到下是上衣、下装、鞋、包）。搭配来自不同系统，来源已隐藏，列的顺序也是随机的。`),
+      el('li', {}, '排序：给每套搭配一个名次，1 = 最好。综合两点来判断：(1) 是否符合请求，比如场合、季节、风格、颜色、请求里点名的单品；(2) 几件单品放在一起是否协调、好看。名次不能重复，点了已被占用的名次，原来那列会被清空。'),
+      el('li', {}, '不符合请求：如果某套搭配明显不适合这条请求（例如面试却是运动装，冬天却穿凉鞋，请求点名白色运动鞋却给了黑靴子），就勾选它。可以勾多套，也可以一套都不勾。'),
+      el('li', {}, '如果两个系统给出了完全相同的搭配，它们已合并成一列，所以有的屏少于 5 列。'),
+      el('li', {}, '不用想太久，凭第一印象即可，每屏大约 30 秒。进度会自动保存在这个浏览器里，可以中途关掉再用同一个名字继续。'),
+      el('li', {}, '全部完成后点"下载结果"，把下载的 JSON 文件发给负责汇总的同学。')),
+    el('p', {}, name, ' ', go)));
+  updateHeader();
+}
+
+function showQuery() {
+  const qid = state.qorder[pos], q = qById[qid];
+  const cols = state.colorder[qid].map(oid => q.outfits.find(o => o.oid === oid));
+  const r = state.ratings[qid] || (state.ratings[qid] = { ranks: {}, unsuitable: [], seconds: 0 });
+  r.order = state.colorder[qid];
+  enteredAt = Date.now();
+  const n = cols.length;
+  const slots = EVAL.slot_order.filter(s => cols.some(o => o.items.some(it => it.slot === s)));
+
+  const app = document.getElementById('app'); app.innerHTML = '';
+  app.append(el('div', { class: 'request' }, el('small', {}, `第 ${pos + 1} / ${state.qorder.length} 屏 · 用户请求`), q.request));
+  const grid = el('div', { class: 'grid' });
+  grid.style.gridTemplateColumns = `70px repeat(${n}, minmax(120px, 1fr))`;
+  grid.append(el('div', {}));
+  cols.forEach((o, i) => grid.append(el('div', { class: 'colhead' }, '搭配 ' + LETTERS[i])));
+  for (const s of slots) {
+    grid.append(el('div', { class: 'lab' }, SLOT_ZH[s] || s));
+    for (const o of cols) {
+      const it = o.items.find(x => x.slot === s);
+      if (!it) { grid.append(el('div', { class: 'cell empty' }, '无')); continue; }
+      const img = el('img', { src: 'data:image/jpeg;base64,' + EVAL.images[it.img], alt: SLOT_ZH[s] || s, loading: 'lazy' });
+      if (it.name) img.title = it.name;
+      grid.append(el('div', { class: 'cell' }, img));
+    }
+  }
+  grid.append(el('div', { class: 'lab' }, '名次'));
+  const next = el('button', { class: 'btn primary' });
+  function refresh() {
+    grid.querySelectorAll('.ranks').forEach(div => {
+      const oid = div.dataset.oid;
+      div.querySelectorAll('button').forEach(b => b.classList.toggle('on', r.ranks[oid] === +b.dataset.k)); });
+    grid.querySelectorAll('.flag').forEach(lab => lab.classList.toggle('on', r.unsuitable.includes(lab.dataset.oid)));
+    const ok = isComplete(qid); next.disabled = !ok;
+    next.textContent = pos === state.qorder.length - 1 ? '完成' : '下一屏';
+    updateHeader();
+  }
+  for (const o of cols) {
+    const ranks = el('div', { class: 'ranks' }); ranks.dataset.oid = o.oid;
+    for (let k = 1; k <= n; k++) {
+      const b = el('button', { onclick: () => {
+        for (const [other, v] of Object.entries(r.ranks)) if (v === k && other !== o.oid) delete r.ranks[other];
+        r.ranks[o.oid] = k; save(); refresh(); } }, String(k));
+      b.dataset.k = k; ranks.append(b);
+    }
+    const cb = el('input', { type: 'checkbox' }); cb.checked = r.unsuitable.includes(o.oid);
+    cb.onchange = () => { r.unsuitable = r.unsuitable.filter(x => x !== o.oid); if (cb.checked) r.unsuitable.push(o.oid); save(); refresh(); };
+    const flag = el('label', { class: 'flag' }, cb, ' 不符合请求'); flag.dataset.oid = o.oid;
+    grid.append(el('div', { class: 'ctrl' }, ranks, flag));
+  }
+  app.append(grid);
+  const prev = el('button', { class: 'btn', onclick: () => { leave(); pos--; showQuery(); } }, '上一屏');
+  if (pos === 0) prev.disabled = true;
+  next.onclick = () => { leave(); pos++; pos < state.qorder.length ? showQuery() : showEnd(); };
+  app.append(el('div', { class: 'nav' }, prev, el('span', { class: 'hint' }, '1 = 最好。给每列选一个名次后才能进入下一屏。'), next));
+  refresh();
+  window.scrollTo(0, 0);
+}
+function leave() { const qid = state.qorder[pos]; const r = state.ratings[qid];
+  if (r) { r.seconds = (r.seconds || 0) + (Date.now() - enteredAt) / 1000; r.updated = new Date().toISOString(); } save(); }
+
+function resultJSON() { return JSON.stringify({ rater: state.rater, version: state.version, started: state.started,
+  finished: new Date().toISOString(), n_complete: nDone(), ratings: state.ratings }, null, 1); }
+
+function showEnd() {
+  updateHeader();
+  const app = document.getElementById('app'); app.innerHTML = '';
+  const N = state.qorder.length, n = nDone();
+  const dl = el('button', { class: 'btn primary', onclick: () => {
+    const blob = new Blob([resultJSON()], { type: 'application/json' });
+    const a = el('a', { href: URL.createObjectURL(blob), download: `human_eval_${state.rater}.json` });
+    document.body.append(a); a.click(); a.remove(); } }, '下载结果');
+  const ta = el('textarea', { readonly: '' }); ta.value = resultJSON();
+  const back = el('button', { class: 'btn', onclick: () => { pos = Math.max(0, state.qorder.findIndex(id => !isComplete(id))); if (pos < 0) pos = 0; showQuery(); } }, '返回修改');
+  app.append(el('div', { class: 'box' },
+    el('h1', {}, n === N ? '全部完成，谢谢！' : `已完成 ${n} / ${N}`),
+    el('p', {}, '点"下载结果"保存 JSON 文件，然后发给负责汇总的同学。如果下载没有反应，可以复制下面框里的全部内容，保存成 .json 文件发过去。'),
+    el('p', {}, dl, ' ', back), ta));
+}
+
+showStart();
+</script>
+</body>
+</html>
