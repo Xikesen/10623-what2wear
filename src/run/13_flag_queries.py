@@ -1,6 +1,6 @@
 """Flag queries whose returned outfits contain a bad item, and recompute the metrics without them.
 
-A bad item is one that 12_audit_catalog.py would flag (same prompts and thresholds):
+A bad item is one that 11_audit_catalog.py would flag (same prompts and thresholds):
   non_product     looks like a person / street-style photo / money / text / ... rather than a product
   wrong_category  looks clearly like another category than its Polyvore label
 A query is flagged if any outfit of any of the --systems contains a bad item
@@ -14,7 +14,7 @@ bad_items.html (random bad items, to check by eye)
 
 Example (Colab):
   python -m src.run.13_flag_queries --results_dir <RES> --out <RES>/flagged \
-      --systems B1,B2,B3,B2_CP,Full,B2_f4,B2_CP_f4,Full_f4
+      --systems B1,B2,B3,Full
 """
 import argparse
 import base64
@@ -35,7 +35,7 @@ KEYS = ['judge_compat', 'clip_score', 'diversity', 'plan_text_pct', 'anchor_slot
 def parse_args():
     p = argparse.ArgumentParser()
     p.add_argument('--results_dir', required=True)
-    p.add_argument('--systems', default='B1,B2,B3,B2_CP,Full,B2_f4,B2_CP_f4,Full_f4')
+    p.add_argument('--systems', default='B1,B2,B3,Full')
     p.add_argument('--outfits', choices=['all', 'first'], default='all')
     p.add_argument('--out', default='results/flagged')
     p.add_argument('--polyvore_dir', default='./datasets/polyvore')
@@ -60,7 +60,7 @@ def mean_metrics(recs):
 
 
 def main(args):
-    audit = importlib.import_module('.12_audit_catalog', package=__package__)
+    audit = importlib.import_module('.11_audit_catalog', package=__package__)
     from ..data.datasets import polyvore
     from ..textcond.common import ItemTable, encode_texts
     device = 'cuda' if torch.cuda.is_available() else 'cpu'

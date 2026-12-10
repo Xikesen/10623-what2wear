@@ -1,6 +1,6 @@
 """Analyse the human ratings collected with human_eval.html.
 
-Inputs: the key written by 9_build_human_eval.py and one JSON file per rater.
+Inputs: the key written by 14_build_human_eval.py and one JSON file per rater.
 Outputs (in --out): report.md, summary.json, mean_rank.csv, winrate.csv, by_category.csv, long.csv
 
 Metrics
@@ -15,7 +15,7 @@ Systems that gave the same outfit share one column on the page; they get the ave
 of the ranks they jointly occupy (e.g. two systems sharing rank 2 of 4 both get 2.5 of 5).
 
 Example:
-  python -m src.run.10_analyze_human_eval --key <dir>/human_eval_key.json \
+  python -m src.run.15_analyze_human_eval --key <dir>/human_eval_key.json \
       --ratings <dir>/ratings/*.json --out <dir>/analysis
 """
 import argparse

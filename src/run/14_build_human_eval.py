@@ -7,8 +7,10 @@ results/final_<system>/per_query.jsonl, merge identical outfits, and write
   <out>/human_eval_preview.csv one row per query and system, for checking
 
 Example (Colab):
-  python -m src.run.9_build_human_eval --results_dir <Drive>/results \
-      --systems B1,B2,B3,B2_CP,Full --out <Drive>/results/human_eval
+  python -m src.run.14_build_human_eval --results_dir <Drive>/results \
+      --systems B1,B2,B1_CP,B3,Full --out <Drive>/results/human_eval
+B1_CP is the earlier B3 (B1 pools reranked by the CP model), which the raters also saw.
+Keep this system order: it fixes the outfit ids o0..o4 that the rating files refer to.
 """
 import argparse
 import base64
@@ -27,7 +29,7 @@ ROOT = Path(__file__).resolve().parents[2]
 def parse_args():
     p = argparse.ArgumentParser()
     p.add_argument('--results_dir', default='results')
-    p.add_argument('--systems', default='B1,B2,B3,B2_CP,Full')
+    p.add_argument('--systems', default='B1,B2,B1_CP,B3,Full')
     p.add_argument('--queries', default=str(ROOT / 'data/human_eval/human_eval_queries.json'))
     p.add_argument('--template', default=str(ROOT / 'data/human_eval/page_template.html'))
     p.add_argument('--out', default='results/human_eval')
@@ -88,7 +90,7 @@ def main(args):
     per_sys = {}
     for s in systems:
         path = Path(args.results_dir) / f'final_{s}' / 'per_query.jsonl'
-        assert path.exists(), f'missing {path} (run 7_eval_systems.py with --name {s} first)'
+        assert path.exists(), f'missing {path} (run 12_eval_systems.py with --name {s} first)'
         per_sys[s] = {r['id']: r for r in read_jsonl(path) if r['id'] in wanted}
         missing = wanted - set(per_sys[s])
         assert not missing, f'{s}: {len(missing)} selected queries have no result, e.g. {sorted(missing)[:3]}'

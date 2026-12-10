@@ -17,7 +17,7 @@ request ─► LLM planner ─► FashionCLIP (frozen) ─► text-conditioned O
 
 The selector is built on our replication of OutfitTransformer ([Sarkar et al., WACV 2023](https://arxiv.org/abs/2204.04812)), using the open-source implementation by Wonjun Oh ([owj0421/outfit-transformer](https://github.com/owj0421/outfit-transformer)).
 
-## Status (updated Dec 2 2026)
+## Status (updated Dec 10 2026)
 
 | Part | Status |
 |---|---|
@@ -33,12 +33,10 @@ The selector is built on our replication of OutfitTransformer ([Sarkar et al., W
 | LoRA planner (Qwen2.5-3B) and B2 (prompted planner) | Done (Xinyu) |
 | Request-outfit pairs in this repository (`data/pairs/`) | Done (Xinyu) |
 | 150 hand-written test requests (`data/pairs/human/outfit_requests.txt`) | Done (Ziyue) |
-| Planner scripts in this repository | Next (Xinyu; currently on NERSC) |
 | Full pipeline code: planner -> FashionCLIP pools -> selector (`src/pipeline`, steps 7-9) | Done (code); LoRA planner smoke test on real requests OK |
-| Outfit prior: flow-matching generator of item image embeddings (`src/generator`, step 10) | Done (code, mock-tested; not trained yet) |
-| End-to-end results, ablations, demo images (`final_pipeline_colab.ipynb`) | Next |
-| Full pipeline, ablations, demo | Next (Coco) |
-| Human evaluation, poster | Next (all) |
+| Final evaluation: B1, B2, B3, Ours on 2,000 test requests, cleaned catalog (steps 10-13) | Done (Ziyue) |
+| Human evaluation: 50 requests, 3 raters (steps 14-15) | Done (all) |
+| Side experiment, not in the final report: flow-matching outfit prior (`src/generator`, step 16) | Trained on Colab (Coco) |
 
 ### Replication (Polyvore nondisjoint test)
 
@@ -87,6 +85,8 @@ The CP model is at chance on relevance negatives; the request token raises relev
 | B3 CP rerank | **0.800** | 0.246 | 0.67% | 0.99% | 0.152 | 0.098 |
 | Text-conditioned selector | 0.723 | 0.247 | 0.72% | 1.02% | 0.124 | 0.119 |
 
+This midway B3 reranks B1's pools; in the final evaluation it is called B1_CP, and B3 reranks the planner's pools instead.
+
 Joint selection raises judge compatibility from 0.357 to 0.72-0.80, so the first half of our hypothesis holds. The request token does not yet add relevance once the pools are filtered by FashionCLIP: the selector's CLIP score and ground-truth hits are within 0.001 and 0.05 points of B3 (not tested for significance), and it gives up 0.077 judge compatibility. Likely reasons: training relevance negatives are much easier than choosing among 10 already-relevant items; the judge shares B3's architecture, data and objective; and titles are short and often shared. Both rerankers also return near-duplicate outfits (diversity 0.15 and 0.12 vs. 0.46 for B1). Next steps: harder relevance negatives (outfits retrieved for the same title) and a diversity penalty across the M outfits.
 
 ### LoRA planner (after midway)
@@ -126,8 +126,15 @@ evaluation with 3 raters. Pipelines, metric definitions and how to rerun:
 
 ```
 midway_colab_A100.ipynb          Colab notebook for all midway runs (with outputs)
-final_pipeline_colab.ipynb       Colab notebook: full pipeline, end-to-end table, ablations, demo images
+final_pipeline_colab.ipynb       Colab notebook: full pipeline, end-to-end table, ablations, demo images,
+                                 and the outfit-prior side experiment (last section)
+final_eval_colab.ipynb           Colab notebook: final evaluation (four pipelines) and human evaluation
 models/planner_lora_llm/         LoRA adapter of the planner (Qwen2.5-3B-Instruct), train args, eval summaries
+data/pairs/                      request -> outfit training pairs (LLM-written requests), 150 hand-written requests
+data/test/                       the 2,000 test requests and the planner plans of the final evaluation
+data/catalog_audit/              items removed from the cleaned catalog
+data/human_eval/                 requests and page template of the human evaluation
+Results/final_eval/              final evaluation: metrics, off-target flags, human ratings and analysis
 Results/planner/                 planner progress report and training loss curve
 Results/Test/
   model_tests.ipynb              component tests, first run (NERSC)
@@ -147,14 +154,21 @@ src/
     7_plan.py                       full pipeline 1/2: planner (LoRA or prompted) writes plans for the queries
     8_pipeline_eval.py              full pipeline 2/2: plans -> FashionCLIP pools -> selector -> metrics
     9_demo.py                       one request -> outfits, printed and saved as an image grid
-    10_train_generator.py           train the outfit prior (flow matching, or the regression ablation)
+    10_generate_plans.py            final evaluation: planner plans for the 2,000 test requests
+    11_audit_catalog.py             final evaluation: FashionCLIP audit of the catalog (exclude list)
+    12_eval_systems.py              final evaluation: one pipeline (B1 / B2 / B3 / Full), all automatic metrics
+    13_flag_queries.py              final evaluation: off-target rate
+    14_build_human_eval.py          human evaluation: blinded rating page and answer key
+    15_analyze_human_eval.py        human evaluation: ranks, win rates, significance tests
+    16_train_generator.py           side experiment: train the outfit prior (flow matching or regression)
   textcond/                         request-outfit pairs, fast batched scoring (new; see its README)
   pipeline/                         planner (prompt, plan parser, Qwen + LoRA) and the end-to-end composition
-  generator/                        outfit prior: request + planned slots -> one FashionCLIP image embedding per slot
+  generator/                        side experiment: outfit prior (request + planned slots -> image embeddings)
   data/      Polyvore datasets (Hugging Face mirror) and collate functions
   models/    OutfitTransformer, its CLIP variant, and the text-conditioned selector
   demo/      Gradio demo from the original repository
-  evaluation/, utils/
+  utils/     helpers; rename_systems.py renames final-evaluation results written before Dec 10
+  evaluation/
 ```
 
 ## How to run
@@ -211,29 +225,45 @@ python -m src.run.8_pipeline_eval --plans results/plans/lora_t07_s3.jsonl --n_pl
 python -m src.run.8_pipeline_eval --slots oracle --titles_json polyvore_outfit_titles.json --selector cp \
     --selector_checkpoint checkpoints/compatibility_clip_seed42/epoch_44.pth --judge_checkpoint $JUDGE --out_name check_oracle_cp
 
-# 10. Outfit prior (generative): train on data/pairs train files, then retrieve with generated image embeddings
-python -m src.run.10_train_generator --project_name flow_v1
-python -m src.run.10_train_generator --objective regress --project_name regress_v1     # ablation
+# 10. Demo
+python -m src.run.9_demo --request "a vintage casual look for an autumn date, with a brown jacket" \
+    --selector_checkpoint checkpoints/textcond_v1/best.pth --save results/demo/autumn_date.png
+
+# 11. Final evaluation and human evaluation (scripts 10-15): see Results/final_eval/README.md
+python -m src.run.12_eval_systems --name B3_clean --queries_jsonl data/test/test_2000_v2.jsonl.gz \
+    --slots fixed --text plan --plans_jsonl data/test/plans_b2_v2.jsonl \
+    --selector cp --selector_checkpoint checkpoints/compatibility_clip_seed42/epoch_44.pth \
+    --judge_checkpoint $JUDGE --exclude_items data/catalog_audit/exclude_items.json
+```
+
+`final_pipeline_colab.ipynb` runs steps 9-10 for every row of the end-to-end tables; `final_eval_colab.ipynb` runs
+the final evaluation and the human evaluation.
+
+Add `--demo` to the training and test scripts for a quick smoke test on 3 batches.
+
+## Side experiment: outfit prior (not in the final report)
+
+The planner writes a text plan; retrieval compares the FashionCLIP *text* embedding of each slot description with the
+catalog's *image* embeddings. The outfit prior (`src/generator/flow_prior.py`, 6-layer transformer, conditional flow
+matching) instead generates the *image* embedding of every planned slot jointly, conditioned on the request and the
+descriptions, as the prior of DALL-E 2 does for single images. Several samples per plan give different outfits. It is
+trained on the LLM-written train pairs (`data/pairs/llm/pairs_llm_train.jsonl.gz`) and validated on the valid pairs.
+This is a small exploratory experiment; its results are not part of the final report.
+
+```bash
+python -m src.run.16_train_generator --project_name flow_v1
+python -m src.run.16_train_generator --objective regress --project_name regress_v1     # ablation
 python -m src.run.8_pipeline_eval --plans results/plans/lora_t07_s3.jsonl --n_plans 1 \
     --selector textcond --selector_checkpoint checkpoints/textcond_v1/best.pth \
     --query gen --generator_checkpoint checkpoints/generator_flow_v1/best.pth \
     --judge_checkpoint $JUDGE --out_name e2e_full_gen
 #   --query mix --mix 0.5 (generated + text), --gen_samples 3, --gen_temp 0.5, --guidance 2
-
-# 11. Demo (add --query gen --generator_checkpoint ... to use the outfit prior)
-python -m src.run.9_demo --request "a vintage casual look for an autumn date, with a brown jacket" \
-    --selector_checkpoint checkpoints/textcond_v1/best.pth --save results/demo/autumn_date.png
+#   9_demo.py takes the same --query gen --generator_checkpoint ... options
 ```
 
-**Outfit prior.** The planner writes a text plan; retrieval used to compare the FashionCLIP *text* embedding of each slot
-description with the catalog's *image* embeddings. The outfit prior (`src/generator/flow_prior.py`, 6-layer transformer,
-conditional flow matching) instead generates the *image* embedding of every planned slot jointly, conditioned on the
-request and the descriptions, as the prior of DALL-E 2 does for single images. Several samples per plan give different
-outfits. It is trained only on the train files of `data/pairs/`.
+The last section of `final_pipeline_colab.ipynb` trains it and runs these rows.
 
-`final_pipeline_colab.ipynb` runs steps 9-11 for every row of the final tables.
-
-Add `--demo` to the training and test scripts for a quick smoke test on 3 batches.
+## Data and environment
 
 **Data.** Item metadata and outfits come from the Hugging Face mirrors `owj0421/polyvore` and `owj0421/polyvore-outfits` (nondisjoint split). Outfit titles for B1 (`polyvore_outfit_titles.json`) come from `mvasil/polyvore-outfits`, which requires accepting its terms and logging in with a Hugging Face token. The dataset is used for academic research only.
 

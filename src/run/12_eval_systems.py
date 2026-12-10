@@ -1,10 +1,13 @@
-"""Final comparison on the 2,000-request test set (150 human + 1,850 Polyvore titles).
+"""Final comparison on the 2,000-request test set (150 hand-written + 1,850 LLM-written requests).
 
-Each system = (slots, retrieval text, selector):
-  B1       --slots fixed --text request                       --selector none
-  B2       --slots plan  --text plan   --plans_jsonl <B2 plans> --selector none
-  B3       --slots fixed --text request                       --selector cp       --selector_checkpoint <CP>
-  Full     --slots plan  --text plan   --plans_jsonl <LoRA plans> --selector textcond --selector_checkpoint <selector>
+Each system = (slots, retrieval text, selector). --name is the results folder
+(results/final_<name>; add the suffix _clean for runs with --exclude_items):
+  B1       --slots fixed --text request                         --selector none
+  B2       --slots fixed --text plan --plans_jsonl <plans>      --selector none
+  B3       --slots fixed --text plan --plans_jsonl <plans>      --selector cp       --selector_checkpoint <CP>
+  Full     --slots fixed --text plan --plans_jsonl <plans>      --selector textcond --selector_checkpoint <selector>
+  B1_CP    --slots fixed --text request                         --selector cp       --selector_checkpoint <CP>
+           (earlier B3: B1 pools reranked by the CP model; only shown to the human raters)
 
 --slots fixed     every query fills --fixed_slots (default tops,bottoms,shoes,bags)
 --slots plan      the slots the planner wrote (first line per valid slot; at most one
@@ -33,8 +36,10 @@ Metrics per query (aggregated overall, by source, by kind, by title level):
 A per-query file (returned item ids and scores) is written for figures.
 
 Usage:
-  python -m src.run.7_eval_systems --name B1 --queries_jsonl data/test/test_2000.jsonl.gz \
-      --slots fixed --text request --selector none --judge_checkpoint <judge epoch_46.pth>
+  python -m src.run.12_eval_systems --name B3_clean --queries_jsonl data/test/test_2000_v2.jsonl.gz \
+      --slots fixed --text plan --plans_jsonl data/test/plans_b2_v2.jsonl \
+      --selector cp --selector_checkpoint <CP epoch_44.pth> --judge_checkpoint <judge epoch_46.pth> \
+      --exclude_items data/catalog_audit/exclude_items.json
 """
 import gzip
 import json
@@ -79,7 +84,7 @@ def parse_args():
     p.add_argument('--N_small', type=int, default=3)
     p.add_argument('--max_combos', type=int, default=2000)
     p.add_argument('--exclude_items', type=str, default=None,
-                   help='exclude_items.json from 12_audit_catalog.py; these items are removed from the catalog')
+                   help='exclude_items.json from 11_audit_catalog.py; these items are removed from the catalog')
     p.add_argument('--beam', type=int, default=20)
     p.add_argument('--limit', type=int, default=None, help='only the first N queries (smoke test)')
     return p.parse_args()

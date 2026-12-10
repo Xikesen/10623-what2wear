@@ -5,12 +5,12 @@ Fine-tuned planner: add --adapter <LoRA folder> (e.g. models/planner_lora_llm); 
 trained with the B2 system prompt, so pass the same --system_prompt_file.
 
 Output: one line per query, {"id", "plan", "raw"}; "plan" keeps only "slot: description"
-lines, "raw" is the full model output. 7_eval_systems.py reads "plan".
+lines, "raw" is the full model output. 12_eval_systems.py reads "plan".
 
 Usage:
-  python -m src.run.8_generate_plans --queries_jsonl data/test/test_2000.jsonl.gz \
+  python -m src.run.10_generate_plans --queries_jsonl data/test/test_2000.jsonl.gz \
       --out plans_b2.jsonl --system_prompt_file b2_system_prompt.txt
-  python -m src.run.8_generate_plans --queries_jsonl data/test/test_2000.jsonl.gz \
+  python -m src.run.10_generate_plans --queries_jsonl data/test/test_2000.jsonl.gz \
       --out plans_lora.jsonl --system_prompt_file b2_system_prompt.txt --adapter models/planner_lora_llm
 """
 import gzip

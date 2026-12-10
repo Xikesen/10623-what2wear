@@ -1,5 +1,5 @@
 {
-  "system": "B2_CP_clean",
+  "system": "B3_clean",
   "metrics": {
     "all": {
       "judge_compat": 0.5974,
@@ -83,7 +83,7 @@
     }
   },
   "config": {
-    "name": "B2_CP_clean",
+    "name": "B3_clean",
     "queries_jsonl": "/content/drive/MyDrive/10623/What2Wear_Project/midway_outputs/ziyue_outputs/test_2000_v2.jsonl.gz",
     "slots": "fixed",
     "fixed_slots": "tops,bottoms,shoes,bags",

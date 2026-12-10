@@ -1,5 +1,7 @@
 """Train the outfit prior (generative model: request + planned slots -> item image embeddings).
 
+Side experiment: not part of the final evaluation or the final report.
+
 Data: Xinyu's LLM-written request -> outfit pairs (train file; validation on the llm valid file).
 Targets: FashionCLIP image embeddings of the outfit's items. Conditions: FashionCLIP
 text embeddings of the request and of each slot's cleaned item name (the planner's
@@ -18,9 +20,9 @@ Note: validation descriptions are the cleaned names of the GT items (oracle-qual
 plans); the end-to-end numbers with the planner's own plans come from 8_pipeline_eval.
 
 Usage (repository root):
-  python -m src.run.10_train_generator --project_name flow_v1 \
+  python -m src.run.16_train_generator --project_name flow_v1 \
       --backup_dir "/content/drive/MyDrive/10623/final_outputs/checkpoints/generator_flow_v1"
-  python -m src.run.10_train_generator --objective regress --project_name regress_v1     # ablation
+  python -m src.run.16_train_generator --objective regress --project_name regress_v1     # ablation
 """
 import json
 import math

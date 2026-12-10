@@ -1,7 +1,7 @@
 """Audit (and optionally clean) the retrieval catalog with FashionCLIP zero-shot labels.
 
 The catalog is every test-split item, grouped by its Polyvore category, exactly as in
-7_eval_systems.py. Each item image (precomputed FashionCLIP image embedding) is compared
+12_eval_systems.py. Each item image (precomputed FashionCLIP image embedding) is compared
 with a set of text prompts: one product prompt per category, plus prompts for things that
 are not a single product (a person wearing an outfit, a street-style photo, money, ...).
 
@@ -11,11 +11,11 @@ Flags
                   category gets > --t_other
 Outputs (in --out)
   audit_stats.json        counts per category and per flag
-  exclude_items.json      flagged item ids, for 7_eval_systems.py --exclude_items
+  exclude_items.json      flagged item ids, for 12_eval_systems.py --exclude_items
   audit_examples.html     random flagged and kept items, to check the flags by eye
 
 Example (Colab):
-  python -m src.run.12_audit_catalog --out <RES>/catalog_audit
+  python -m src.run.11_audit_catalog --out <RES>/catalog_audit
 """
 import argparse
 import base64

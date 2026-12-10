@@ -1,601 +1,601 @@
 rater,qid,category,system,rank,match,shared,seconds
 Coco,h038,anchor,B1,4.0,1,False,96.85000000000001
 Coco,h038,anchor,B2,1.0,1,False,96.85000000000001
-Coco,h038,anchor,B2_CP,3.0,1,False,96.85000000000001
+Coco,h038,anchor,B3,3.0,1,False,96.85000000000001
 Coco,h038,anchor,Full,2.0,1,False,96.85000000000001
 Coco,h113,anchor,B1,4.0,0,False,78.749
 Coco,h113,anchor,B2,2.0,1,False,78.749
-Coco,h113,anchor,B2_CP,1.0,1,False,78.749
+Coco,h113,anchor,B3,1.0,1,False,78.749
 Coco,h113,anchor,Full,3.0,1,False,78.749
 Coco,h052,style,B1,4.0,0,False,46.785
 Coco,h052,style,B2,2.0,1,False,46.785
-Coco,h052,style,B2_CP,3.0,1,False,46.785
+Coco,h052,style,B3,3.0,1,False,46.785
 Coco,h052,style,Full,1.0,1,False,46.785
 Coco,h084,formal,B1,4.0,1,False,28.405
 Coco,h084,formal,B2,1.0,1,False,28.405
-Coco,h084,formal,B2_CP,2.5,1,True,28.405
+Coco,h084,formal,B3,2.5,1,True,28.405
 Coco,h084,formal,Full,2.5,1,True,28.405
 Coco,h004,daily,B1,1.0,0,False,52.2
 Coco,h004,daily,B2,4.0,1,False,52.2
-Coco,h004,daily,B2_CP,2.0,1,False,52.2
+Coco,h004,daily,B3,2.0,1,False,52.2
 Coco,h004,daily,Full,3.0,1,False,52.2
 Coco,h070,color,B1,3.5,0,True,17.233
 Coco,h070,color,B2,3.5,0,True,17.233
-Coco,h070,color,B2_CP,1.5,1,True,17.233
+Coco,h070,color,B3,1.5,1,True,17.233
 Coco,h070,color,Full,1.5,1,True,17.233
 Coco,h079,daily,B1,3.0,1,False,42.167
 Coco,h079,daily,B2,2.0,1,False,42.167
-Coco,h079,daily,B2_CP,1.0,1,False,42.167
+Coco,h079,daily,B3,1.0,1,False,42.167
 Coco,h079,daily,Full,4.0,1,False,42.167
 Coco,h129,color,B1,1.0,1,False,41.666
 Coco,h129,color,B2,3.0,1,False,41.666
-Coco,h129,color,B2_CP,4.0,1,False,41.666
+Coco,h129,color,B3,4.0,1,False,41.666
 Coco,h129,color,Full,2.0,1,False,41.666
 Coco,h062,style,B1,3.0,1,False,40.933
 Coco,h062,style,B2,4.0,1,False,40.933
-Coco,h062,style,B2_CP,1.0,1,False,40.933
+Coco,h062,style,B3,1.0,1,False,40.933
 Coco,h062,style,Full,2.0,1,False,40.933
 Coco,h035,anchor,B1,3.0,1,False,35.684
 Coco,h035,anchor,B2,2.0,1,False,35.684
-Coco,h035,anchor,B2_CP,4.0,1,False,35.684
+Coco,h035,anchor,B3,4.0,1,False,35.684
 Coco,h035,anchor,Full,1.0,1,False,35.684
 Coco,h010,formal,B1,1.0,1,False,42.599
 Coco,h010,formal,B2,2.0,1,False,42.599
-Coco,h010,formal,B2_CP,3.0,1,False,42.599
+Coco,h010,formal,B3,3.0,1,False,42.599
 Coco,h010,formal,Full,4.0,1,False,42.599
 Coco,h017,anchor,B1,1.0,1,False,21.05
 Coco,h017,anchor,B2,3.0,1,False,21.05
-Coco,h017,anchor,B2_CP,2.0,1,False,21.05
+Coco,h017,anchor,B3,2.0,1,False,21.05
 Coco,h017,anchor,Full,4.0,1,False,21.05
 Coco,h015,formal,B1,4.0,0,False,34
 Coco,h015,formal,B2,1.0,1,False,34
-Coco,h015,formal,B2_CP,2.0,1,False,34
+Coco,h015,formal,B3,2.0,1,False,34
 Coco,h015,formal,Full,3.0,1,False,34
 Coco,h019,weather,B1,4.0,0,False,56.9
 Coco,h019,weather,B2,1.0,1,False,56.9
-Coco,h019,weather,B2_CP,2.5,1,True,56.9
+Coco,h019,weather,B3,2.5,1,True,56.9
 Coco,h019,weather,Full,2.5,1,True,56.9
 Coco,h020,anchor,B1,2.0,1,False,2200.62
 Coco,h020,anchor,B2,1.0,1,False,2200.62
-Coco,h020,anchor,B2_CP,3.0,1,False,2200.62
+Coco,h020,anchor,B3,3.0,1,False,2200.62
 Coco,h020,anchor,Full,4.0,1,False,2200.62
 Coco,h026,style,B1,4.0,1,False,18.984
 Coco,h026,style,B2,2.0,1,False,18.984
-Coco,h026,style,B2_CP,3.0,1,False,18.984
+Coco,h026,style,B3,3.0,1,False,18.984
 Coco,h026,style,Full,1.0,1,False,18.984
 Coco,h117,formal,B1,1.0,1,False,30.983
 Coco,h117,formal,B2,2.0,1,False,30.983
-Coco,h117,formal,B2_CP,4.0,1,False,30.983
+Coco,h117,formal,B3,4.0,1,False,30.983
 Coco,h117,formal,Full,3.0,1,False,30.983
 Coco,h094,daily,B1,4.0,1,False,18.782
 Coco,h094,daily,B2,3.0,1,False,18.782
-Coco,h094,daily,B2_CP,1.0,1,False,18.782
+Coco,h094,daily,B3,1.0,1,False,18.782
 Coco,h094,daily,Full,2.0,1,False,18.782
 Coco,h108,color,B1,4.0,0,False,23.684
 Coco,h108,color,B2,1.0,1,False,23.684
-Coco,h108,color,B2_CP,3.0,1,False,23.684
+Coco,h108,color,B3,3.0,1,False,23.684
 Coco,h108,color,Full,2.0,1,False,23.684
 Coco,h143,daily,B1,3.0,0,False,35.016
 Coco,h143,daily,B2,2.0,0,False,35.016
-Coco,h143,daily,B2_CP,1.0,0,False,35.016
+Coco,h143,daily,B3,1.0,0,False,35.016
 Coco,h143,daily,Full,4.0,0,False,35.016
 Coco,h137,weather,B1,1.0,1,False,15.084
 Coco,h137,weather,B2,4.0,1,False,15.084
-Coco,h137,weather,B2_CP,3.0,1,False,15.084
+Coco,h137,weather,B3,3.0,1,False,15.084
 Coco,h137,weather,Full,2.0,1,False,15.084
 Coco,h077,daily,B1,4.0,1,False,16.05
 Coco,h077,daily,B2,2.0,1,False,16.05
-Coco,h077,daily,B2_CP,3.0,1,False,16.05
+Coco,h077,daily,B3,3.0,1,False,16.05
 Coco,h077,daily,Full,1.0,1,False,16.05
 Coco,h124,formal,B1,3.0,1,False,15.05
 Coco,h124,formal,B2,4.0,1,False,15.05
-Coco,h124,formal,B2_CP,1.0,1,False,15.05
+Coco,h124,formal,B3,1.0,1,False,15.05
 Coco,h124,formal,Full,2.0,1,False,15.05
 Coco,h082,weather,B1,4.0,1,False,21.083
 Coco,h082,weather,B2,3.0,1,False,21.083
-Coco,h082,weather,B2_CP,1.0,1,False,21.083
+Coco,h082,weather,B3,1.0,1,False,21.083
 Coco,h082,weather,Full,2.0,1,False,21.083
 Coco,h066,weather,B1,4.0,1,False,17.466
 Coco,h066,weather,B2,1.0,1,False,17.466
-Coco,h066,weather,B2_CP,3.0,1,False,17.466
+Coco,h066,weather,B3,3.0,1,False,17.466
 Coco,h066,weather,Full,2.0,1,False,17.466
 Coco,h005,daily,B1,4.0,0,False,29.05
 Coco,h005,daily,B2,3.0,1,False,29.05
-Coco,h005,daily,B2_CP,2.0,1,False,29.05
+Coco,h005,daily,B3,2.0,1,False,29.05
 Coco,h005,daily,Full,1.0,1,False,29.05
 Coco,h071,formal,B1,4.0,0,False,22.7
 Coco,h071,formal,B2,3.0,1,False,22.7
-Coco,h071,formal,B2_CP,2.0,1,False,22.7
+Coco,h071,formal,B3,2.0,1,False,22.7
 Coco,h071,formal,Full,1.0,1,False,22.7
 Coco,h029,daily,B1,4.0,0,False,34.033
 Coco,h029,daily,B2,3.0,1,False,34.033
-Coco,h029,daily,B2_CP,2.0,1,False,34.033
+Coco,h029,daily,B3,2.0,1,False,34.033
 Coco,h029,daily,Full,1.0,1,False,34.033
 Coco,h103,formal,B1,4.0,0,False,27.083
 Coco,h103,formal,B2,1.0,1,False,27.083
-Coco,h103,formal,B2_CP,3.0,1,False,27.083
+Coco,h103,formal,B3,3.0,1,False,27.083
 Coco,h103,formal,Full,2.0,1,False,27.083
 Coco,h081,style,B1,4.0,1,False,27.782
 Coco,h081,style,B2,1.0,1,False,27.782
-Coco,h081,style,B2_CP,2.0,1,False,27.782
+Coco,h081,style,B3,2.0,1,False,27.782
 Coco,h081,style,Full,3.0,1,False,27.782
 Coco,h009,color,B1,4.0,0,False,43.301
 Coco,h009,color,B2,3.0,0,False,43.301
-Coco,h009,color,B2_CP,2.0,1,False,43.301
+Coco,h009,color,B3,2.0,1,False,43.301
 Coco,h009,color,Full,1.0,1,False,43.301
 Coco,h099,color,B1,4.0,1,False,21.932
 Coco,h099,color,B2,3.0,1,False,21.932
-Coco,h099,color,B2_CP,2.0,1,False,21.932
+Coco,h099,color,B3,2.0,1,False,21.932
 Coco,h099,color,Full,1.0,1,False,21.932
 Coco,h125,anchor,B1,1.0,1,False,31.232
 Coco,h125,anchor,B2,4.0,0,False,31.232
-Coco,h125,anchor,B2_CP,3.0,0,False,31.232
+Coco,h125,anchor,B3,3.0,0,False,31.232
 Coco,h125,anchor,Full,2.0,1,False,31.232
 Coco,h092,style,B1,4.0,1,False,25.132
 Coco,h092,style,B2,3.0,1,False,25.132
-Coco,h092,style,B2_CP,2.0,1,False,25.132
+Coco,h092,style,B3,2.0,1,False,25.132
 Coco,h092,style,Full,1.0,1,False,25.132
 Coco,h023,anchor,B1,1.0,1,False,33.4
 Coco,h023,anchor,B2,3.0,1,False,33.4
-Coco,h023,anchor,B2_CP,4.0,1,False,33.4
+Coco,h023,anchor,B3,4.0,1,False,33.4
 Coco,h023,anchor,Full,2.0,1,False,33.4
 Coco,h041,formal,B1,4.0,0,False,30.133
 Coco,h041,formal,B2,3.0,0,False,30.133
-Coco,h041,formal,B2_CP,1.0,1,False,30.133
+Coco,h041,formal,B3,1.0,1,False,30.133
 Coco,h041,formal,Full,2.0,1,False,30.133
 Coco,h093,weather,B1,4.0,0,False,27.149
 Coco,h093,weather,B2,3.0,0,False,27.149
-Coco,h093,weather,B2_CP,1.0,1,False,27.149
+Coco,h093,weather,B3,1.0,1,False,27.149
 Coco,h093,weather,Full,2.0,1,False,27.149
 Coco,h036,color,B1,4.0,1,False,20.233
 Coco,h036,color,B2,1.0,1,False,20.233
-Coco,h036,color,B2_CP,2.0,1,False,20.233
+Coco,h036,color,B3,2.0,1,False,20.233
 Coco,h036,color,Full,3.0,1,False,20.233
 Coco,h119,style,B1,1.0,1,False,12.733
 Coco,h119,style,B2,2.0,1,False,12.733
-Coco,h119,style,B2_CP,4.0,1,False,12.733
+Coco,h119,style,B3,4.0,1,False,12.733
 Coco,h119,style,Full,3.0,1,False,12.733
 Coco,h008,formal,B1,1.0,1,False,21.716
 Coco,h008,formal,B2,2.0,1,False,21.716
-Coco,h008,formal,B2_CP,4.0,0,False,21.716
+Coco,h008,formal,B3,4.0,0,False,21.716
 Coco,h008,formal,Full,3.0,0,False,21.716
 Coco,h031,style,B1,4.0,0,False,22.518
 Coco,h031,style,B2,2.0,1,False,22.518
-Coco,h031,style,B2_CP,1.0,1,False,22.518
+Coco,h031,style,B3,1.0,1,False,22.518
 Coco,h031,style,Full,3.0,1,False,22.518
 Coco,h060,weather,B1,1.0,1,False,26.349
 Coco,h060,weather,B2,3.0,0,False,26.349
-Coco,h060,weather,B2_CP,2.0,1,False,26.349
+Coco,h060,weather,B3,2.0,1,False,26.349
 Coco,h060,weather,Full,4.0,0,False,26.349
 Coco,h039,color,B1,4.0,1,False,36.433
 Coco,h039,color,B2,2.0,1,False,36.433
-Coco,h039,color,B2_CP,3.0,1,False,36.433
+Coco,h039,color,B3,3.0,1,False,36.433
 Coco,h039,color,Full,1.0,1,False,36.433
 Coco,h076,anchor,B1,4.0,0,False,46.217
 Coco,h076,anchor,B2,3.0,1,False,46.217
-Coco,h076,anchor,B2_CP,2.0,1,False,46.217
+Coco,h076,anchor,B3,2.0,1,False,46.217
 Coco,h076,anchor,Full,1.0,1,False,46.217
 Coco,h141,color,B1,4.0,1,False,13.515
 Coco,h141,color,B2,3.0,1,False,13.515
-Coco,h141,color,B2_CP,1.5,1,True,13.515
+Coco,h141,color,B3,1.5,1,True,13.515
 Coco,h141,color,Full,1.5,1,True,13.515
 Coco,h001,weather,B1,1.0,1,False,16.683
 Coco,h001,weather,B2,3.0,1,False,16.683
-Coco,h001,weather,B2_CP,4.0,1,False,16.683
+Coco,h001,weather,B3,4.0,1,False,16.683
 Coco,h001,weather,Full,2.0,1,False,16.683
 Coco,h063,style,B1,3.0,1,False,16.817
 Coco,h063,style,B2,1.0,1,False,16.817
-Coco,h063,style,B2_CP,4.0,1,False,16.817
+Coco,h063,style,B3,4.0,1,False,16.817
 Coco,h063,style,Full,2.0,1,False,16.817
 Coco,h086,daily,B1,4.0,1,False,17.283
 Coco,h086,daily,B2,3.0,1,False,17.283
-Coco,h086,daily,B2_CP,2.0,1,False,17.283
+Coco,h086,daily,B3,2.0,1,False,17.283
 Coco,h086,daily,Full,1.0,1,False,17.283
 Coco,h059,weather,B1,2.0,1,False,22.617
 Coco,h059,weather,B2,4.0,1,False,22.617
-Coco,h059,weather,B2_CP,1.0,1,False,22.617
+Coco,h059,weather,B3,1.0,1,False,22.617
 Coco,h059,weather,Full,3.0,1,False,22.617
 Coco,h126,style,B1,4.0,1,False,16.133
 Coco,h126,style,B2,3.0,1,False,16.133
-Coco,h126,style,B2_CP,2.0,1,False,16.133
+Coco,h126,style,B3,2.0,1,False,16.133
 Coco,h126,style,Full,1.0,1,False,16.133
 Xin yu,h103,formal,B1,4.0,0,False,58.717
 Xin yu,h103,formal,B2,3.0,1,False,58.717
-Xin yu,h103,formal,B2_CP,1.0,1,False,58.717
+Xin yu,h103,formal,B3,1.0,1,False,58.717
 Xin yu,h103,formal,Full,2.0,1,False,58.717
 Xin yu,h019,weather,B1,4.0,1,False,179.644
 Xin yu,h019,weather,B2,3.0,1,False,179.644
-Xin yu,h019,weather,B2_CP,1.5,1,True,179.644
+Xin yu,h019,weather,B3,1.5,1,True,179.644
 Xin yu,h019,weather,Full,1.5,1,True,179.644
 Xin yu,h092,style,B1,4.0,0,False,89.11
 Xin yu,h092,style,B2,3.0,1,False,89.11
-Xin yu,h092,style,B2_CP,2.0,1,False,89.11
+Xin yu,h092,style,B3,2.0,1,False,89.11
 Xin yu,h092,style,Full,1.0,1,False,89.11
 Xin yu,h023,anchor,B1,4.0,0,False,83.946
 Xin yu,h023,anchor,B2,1.0,1,False,83.946
-Xin yu,h023,anchor,B2_CP,2.0,1,False,83.946
+Xin yu,h023,anchor,B3,2.0,1,False,83.946
 Xin yu,h023,anchor,Full,3.0,1,False,83.946
 Xin yu,h125,anchor,B1,4.0,0,False,112.665
 Xin yu,h125,anchor,B2,3.0,1,False,112.665
-Xin yu,h125,anchor,B2_CP,1.0,1,False,112.665
+Xin yu,h125,anchor,B3,1.0,1,False,112.665
 Xin yu,h125,anchor,Full,2.0,1,False,112.665
 Xin yu,h141,color,B1,4.0,1,False,47.903
 Xin yu,h141,color,B2,1.0,1,False,47.903
-Xin yu,h141,color,B2_CP,2.5,1,True,47.903
+Xin yu,h141,color,B3,2.5,1,True,47.903
 Xin yu,h141,color,Full,2.5,1,True,47.903
 Xin yu,h059,weather,B1,3.0,1,False,60.785
 Xin yu,h059,weather,B2,4.0,1,False,60.785
-Xin yu,h059,weather,B2_CP,1.0,1,False,60.785
+Xin yu,h059,weather,B3,1.0,1,False,60.785
 Xin yu,h059,weather,Full,2.0,1,False,60.785
 Xin yu,h029,daily,B1,4.0,0,False,46.372
 Xin yu,h029,daily,B2,2.0,1,False,46.372
-Xin yu,h029,daily,B2_CP,3.0,1,False,46.372
+Xin yu,h029,daily,B3,3.0,1,False,46.372
 Xin yu,h029,daily,Full,1.0,1,False,46.372
 Xin yu,h126,style,B1,4.0,1,False,59.316
 Xin yu,h126,style,B2,2.0,1,False,59.316
-Xin yu,h126,style,B2_CP,1.0,1,False,59.316
+Xin yu,h126,style,B3,1.0,1,False,59.316
 Xin yu,h126,style,Full,3.0,1,False,59.316
 Xin yu,h117,formal,B1,4.0,1,False,31.245
 Xin yu,h117,formal,B2,3.0,1,False,31.245
-Xin yu,h117,formal,B2_CP,1.0,1,False,31.245
+Xin yu,h117,formal,B3,1.0,1,False,31.245
 Xin yu,h117,formal,Full,2.0,1,False,31.245
 Xin yu,h026,style,B1,4.0,0,False,30.298
 Xin yu,h026,style,B2,3.0,1,False,30.298
-Xin yu,h026,style,B2_CP,2.0,1,False,30.298
+Xin yu,h026,style,B3,2.0,1,False,30.298
 Xin yu,h026,style,Full,1.0,1,False,30.298
 Xin yu,h005,daily,B1,4.0,0,False,45.233
 Xin yu,h005,daily,B2,3.0,1,False,45.233
-Xin yu,h005,daily,B2_CP,2.0,1,False,45.233
+Xin yu,h005,daily,B3,2.0,1,False,45.233
 Xin yu,h005,daily,Full,1.0,1,False,45.233
 Xin yu,h076,anchor,B1,4.0,0,False,37.254
 Xin yu,h076,anchor,B2,3.0,1,False,37.254
-Xin yu,h076,anchor,B2_CP,1.0,1,False,37.254
+Xin yu,h076,anchor,B3,1.0,1,False,37.254
 Xin yu,h076,anchor,Full,2.0,1,False,37.254
 Xin yu,h017,anchor,B1,4.0,0,False,40.802
 Xin yu,h017,anchor,B2,3.0,1,False,40.802
-Xin yu,h017,anchor,B2_CP,1.0,1,False,40.802
+Xin yu,h017,anchor,B3,1.0,1,False,40.802
 Xin yu,h017,anchor,Full,2.0,1,False,40.802
 Xin yu,h015,formal,B1,4.0,0,False,41.711
 Xin yu,h015,formal,B2,1.0,1,False,41.711
-Xin yu,h015,formal,B2_CP,2.0,1,False,41.711
+Xin yu,h015,formal,B3,2.0,1,False,41.711
 Xin yu,h015,formal,Full,3.0,1,False,41.711
 Xin yu,h071,formal,B1,4.0,0,False,46.049
 Xin yu,h071,formal,B2,1.0,1,False,46.049
-Xin yu,h071,formal,B2_CP,2.0,1,False,46.049
+Xin yu,h071,formal,B3,2.0,1,False,46.049
 Xin yu,h071,formal,Full,3.0,1,False,46.049
 Xin yu,h031,style,B1,4.0,1,False,45.97
 Xin yu,h031,style,B2,3.0,1,False,45.97
-Xin yu,h031,style,B2_CP,1.0,1,False,45.97
+Xin yu,h031,style,B3,1.0,1,False,45.97
 Xin yu,h031,style,Full,2.0,1,False,45.97
 Xin yu,h041,formal,B1,4.0,0,False,40.939
 Xin yu,h041,formal,B2,3.0,1,False,40.939
-Xin yu,h041,formal,B2_CP,1.0,1,False,40.939
+Xin yu,h041,formal,B3,1.0,1,False,40.939
 Xin yu,h041,formal,Full,2.0,1,False,40.939
 Xin yu,h108,color,B1,1.0,1,False,50.415
 Xin yu,h108,color,B2,4.0,0,False,50.415
-Xin yu,h108,color,B2_CP,3.0,1,False,50.415
+Xin yu,h108,color,B3,3.0,1,False,50.415
 Xin yu,h108,color,Full,2.0,1,False,50.415
 Xin yu,h039,color,B1,4.0,0,False,57.013
 Xin yu,h039,color,B2,3.0,1,False,57.013
-Xin yu,h039,color,B2_CP,1.0,1,False,57.013
+Xin yu,h039,color,B3,1.0,1,False,57.013
 Xin yu,h039,color,Full,2.0,1,False,57.013
 Xin yu,h137,weather,B1,3.0,1,False,41.367
 Xin yu,h137,weather,B2,4.0,1,False,41.367
-Xin yu,h137,weather,B2_CP,1.0,1,False,41.367
+Xin yu,h137,weather,B3,1.0,1,False,41.367
 Xin yu,h137,weather,Full,2.0,1,False,41.367
 Xin yu,h099,color,B1,4.0,0,False,44.426
 Xin yu,h099,color,B2,1.0,1,False,44.426
-Xin yu,h099,color,B2_CP,3.0,1,False,44.426
+Xin yu,h099,color,B3,3.0,1,False,44.426
 Xin yu,h099,color,Full,2.0,1,False,44.426
 Xin yu,h008,formal,B1,1.0,1,False,32.121
 Xin yu,h008,formal,B2,2.0,1,False,32.121
-Xin yu,h008,formal,B2_CP,4.0,1,False,32.121
+Xin yu,h008,formal,B3,4.0,1,False,32.121
 Xin yu,h008,formal,Full,3.0,1,False,32.121
 Xin yu,h035,anchor,B1,3.0,0,False,39.502
 Xin yu,h035,anchor,B2,4.0,0,False,39.502
-Xin yu,h035,anchor,B2_CP,1.0,1,False,39.502
+Xin yu,h035,anchor,B3,1.0,1,False,39.502
 Xin yu,h035,anchor,Full,2.0,1,False,39.502
 Xin yu,h036,color,B1,3.0,1,False,59.935
 Xin yu,h036,color,B2,2.0,1,False,59.935
-Xin yu,h036,color,B2_CP,4.0,1,False,59.935
+Xin yu,h036,color,B3,4.0,1,False,59.935
 Xin yu,h036,color,Full,1.0,1,False,59.935
 Xin yu,h020,anchor,B1,4.0,1,False,45.267
 Xin yu,h020,anchor,B2,2.0,1,False,45.267
-Xin yu,h020,anchor,B2_CP,3.0,1,False,45.267
+Xin yu,h020,anchor,B3,3.0,1,False,45.267
 Xin yu,h020,anchor,Full,1.0,1,False,45.267
 Xin yu,h063,style,B1,4.0,1,False,44.668
 Xin yu,h063,style,B2,2.0,1,False,44.668
-Xin yu,h063,style,B2_CP,3.0,1,False,44.668
+Xin yu,h063,style,B3,3.0,1,False,44.668
 Xin yu,h063,style,Full,1.0,1,False,44.668
 Xin yu,h077,daily,B1,4.0,1,False,24.723
 Xin yu,h077,daily,B2,2.0,1,False,24.723
-Xin yu,h077,daily,B2_CP,3.0,1,False,24.723
+Xin yu,h077,daily,B3,3.0,1,False,24.723
 Xin yu,h077,daily,Full,1.0,1,False,24.723
 Xin yu,h001,weather,B1,4.0,0,False,41.393
 Xin yu,h001,weather,B2,3.0,1,False,41.393
-Xin yu,h001,weather,B2_CP,1.0,1,False,41.393
+Xin yu,h001,weather,B3,1.0,1,False,41.393
 Xin yu,h001,weather,Full,2.0,1,False,41.393
 Xin yu,h038,anchor,B1,4.0,1,False,45.051
 Xin yu,h038,anchor,B2,3.0,1,False,45.051
-Xin yu,h038,anchor,B2_CP,2.0,1,False,45.051
+Xin yu,h038,anchor,B3,2.0,1,False,45.051
 Xin yu,h038,anchor,Full,1.0,1,False,45.051
 Xin yu,h062,style,B1,3.0,0,False,588.752
 Xin yu,h062,style,B2,4.0,1,False,588.752
-Xin yu,h062,style,B2_CP,1.0,1,False,588.752
+Xin yu,h062,style,B3,1.0,1,False,588.752
 Xin yu,h062,style,Full,2.0,1,False,588.752
 Xin yu,h143,daily,B1,4.0,0,False,84.278
 Xin yu,h143,daily,B2,1.0,1,False,84.278
-Xin yu,h143,daily,B2_CP,2.0,1,False,84.278
+Xin yu,h143,daily,B3,2.0,1,False,84.278
 Xin yu,h143,daily,Full,3.0,1,False,84.278
 Xin yu,h009,color,B1,4.0,0,False,84.3
 Xin yu,h009,color,B2,2.0,1,False,84.3
-Xin yu,h009,color,B2_CP,3.0,1,False,84.3
+Xin yu,h009,color,B3,3.0,1,False,84.3
 Xin yu,h009,color,Full,1.0,1,False,84.3
 Xin yu,h082,weather,B1,3.0,1,False,25.139
 Xin yu,h082,weather,B2,4.0,1,False,25.139
-Xin yu,h082,weather,B2_CP,2.0,1,False,25.139
+Xin yu,h082,weather,B3,2.0,1,False,25.139
 Xin yu,h082,weather,Full,1.0,1,False,25.139
 Xin yu,h079,daily,B1,4.0,0,False,58.364
 Xin yu,h079,daily,B2,1.0,1,False,58.364
-Xin yu,h079,daily,B2_CP,3.0,1,False,58.364
+Xin yu,h079,daily,B3,3.0,1,False,58.364
 Xin yu,h079,daily,Full,2.0,1,False,58.364
 Xin yu,h113,anchor,B1,4.0,0,False,60.411
 Xin yu,h113,anchor,B2,2.0,1,False,60.411
-Xin yu,h113,anchor,B2_CP,1.0,1,False,60.411
+Xin yu,h113,anchor,B3,1.0,1,False,60.411
 Xin yu,h113,anchor,Full,3.0,1,False,60.411
 Xin yu,h093,weather,B1,4.0,1,False,43.719
 Xin yu,h093,weather,B2,1.0,1,False,43.719
-Xin yu,h093,weather,B2_CP,2.0,1,False,43.719
+Xin yu,h093,weather,B3,2.0,1,False,43.719
 Xin yu,h093,weather,Full,3.0,1,False,43.719
 Xin yu,h084,formal,B1,4.0,1,False,63.331
 Xin yu,h084,formal,B2,3.0,1,False,63.331
-Xin yu,h084,formal,B2_CP,1.5,1,True,63.331
+Xin yu,h084,formal,B3,1.5,1,True,63.331
 Xin yu,h084,formal,Full,1.5,1,True,63.331
 Xin yu,h060,weather,B1,4.0,1,False,25.081
 Xin yu,h060,weather,B2,2.0,1,False,25.081
-Xin yu,h060,weather,B2_CP,1.0,1,False,25.081
+Xin yu,h060,weather,B3,1.0,1,False,25.081
 Xin yu,h060,weather,Full,3.0,1,False,25.081
 Xin yu,h052,style,B1,4.0,1,False,176.714
 Xin yu,h052,style,B2,2.0,1,False,176.714
-Xin yu,h052,style,B2_CP,1.0,1,False,176.714
+Xin yu,h052,style,B3,1.0,1,False,176.714
 Xin yu,h052,style,Full,3.0,1,False,176.714
 Xin yu,h119,style,B1,4.0,1,False,49.247
 Xin yu,h119,style,B2,3.0,1,False,49.247
-Xin yu,h119,style,B2_CP,2.0,1,False,49.247
+Xin yu,h119,style,B3,2.0,1,False,49.247
 Xin yu,h119,style,Full,1.0,1,False,49.247
 Xin yu,h004,daily,B1,4.0,1,False,27.712
 Xin yu,h004,daily,B2,1.0,1,False,27.712
-Xin yu,h004,daily,B2_CP,3.0,1,False,27.712
+Xin yu,h004,daily,B3,3.0,1,False,27.712
 Xin yu,h004,daily,Full,2.0,1,False,27.712
 Xin yu,h070,color,B1,3.5,1,True,24.616
 Xin yu,h070,color,B2,3.5,1,True,24.616
-Xin yu,h070,color,B2_CP,1.5,1,True,24.616
+Xin yu,h070,color,B3,1.5,1,True,24.616
 Xin yu,h070,color,Full,1.5,1,True,24.616
 Xin yu,h094,daily,B1,4.0,0,False,69.818
 Xin yu,h094,daily,B2,1.0,1,False,69.818
-Xin yu,h094,daily,B2_CP,2.0,1,False,69.818
+Xin yu,h094,daily,B3,2.0,1,False,69.818
 Xin yu,h094,daily,Full,3.0,1,False,69.818
 Xin yu,h129,color,B1,4.0,0,False,36.691
 Xin yu,h129,color,B2,3.0,1,False,36.691
-Xin yu,h129,color,B2_CP,1.0,1,False,36.691
+Xin yu,h129,color,B3,1.0,1,False,36.691
 Xin yu,h129,color,Full,2.0,1,False,36.691
 Xin yu,h066,weather,B1,4.0,0,False,69.651
 Xin yu,h066,weather,B2,1.0,1,False,69.651
-Xin yu,h066,weather,B2_CP,2.0,1,False,69.651
+Xin yu,h066,weather,B3,2.0,1,False,69.651
 Xin yu,h066,weather,Full,3.0,1,False,69.651
 Xin yu,h081,style,B1,4.0,0,False,78.141
 Xin yu,h081,style,B2,1.0,1,False,78.141
-Xin yu,h081,style,B2_CP,3.0,1,False,78.141
+Xin yu,h081,style,B3,3.0,1,False,78.141
 Xin yu,h081,style,Full,2.0,1,False,78.141
 Xin yu,h010,formal,B1,4.0,1,False,29.905
 Xin yu,h010,formal,B2,3.0,1,False,29.905
-Xin yu,h010,formal,B2_CP,2.0,1,False,29.905
+Xin yu,h010,formal,B3,2.0,1,False,29.905
 Xin yu,h010,formal,Full,1.0,1,False,29.905
 Xin yu,h124,formal,B1,4.0,0,False,82.255
 Xin yu,h124,formal,B2,3.0,0,False,82.255
-Xin yu,h124,formal,B2_CP,2.0,0,False,82.255
+Xin yu,h124,formal,B3,2.0,0,False,82.255
 Xin yu,h124,formal,Full,1.0,0,False,82.255
 Xin yu,h086,daily,B1,4.0,1,False,46.611
 Xin yu,h086,daily,B2,3.0,1,False,46.611
-Xin yu,h086,daily,B2_CP,1.0,1,False,46.611
+Xin yu,h086,daily,B3,1.0,1,False,46.611
 Xin yu,h086,daily,Full,2.0,1,False,46.611
 Ziyue,h035,anchor,B1,4.0,0,False,302.594
 Ziyue,h035,anchor,B2,3.0,0,False,302.594
-Ziyue,h035,anchor,B2_CP,1.0,1,False,302.594
+Ziyue,h035,anchor,B3,1.0,1,False,302.594
 Ziyue,h035,anchor,Full,2.0,0,False,302.594
 Ziyue,h117,formal,B1,4.0,1,False,106.991
 Ziyue,h117,formal,B2,1.0,1,False,106.991
-Ziyue,h117,formal,B2_CP,2.0,1,False,106.991
+Ziyue,h117,formal,B3,2.0,1,False,106.991
 Ziyue,h117,formal,Full,3.0,1,False,106.991
 Ziyue,h113,anchor,B1,4.0,0,False,130.292
 Ziyue,h113,anchor,B2,1.0,1,False,130.292
-Ziyue,h113,anchor,B2_CP,3.0,1,False,130.292
+Ziyue,h113,anchor,B3,3.0,1,False,130.292
 Ziyue,h113,anchor,Full,2.0,1,False,130.292
 Ziyue,h103,formal,B1,4.0,0,False,84.813
 Ziyue,h103,formal,B2,3.0,0,False,84.813
-Ziyue,h103,formal,B2_CP,1.0,1,False,84.813
+Ziyue,h103,formal,B3,1.0,1,False,84.813
 Ziyue,h103,formal,Full,2.0,1,False,84.813
 Ziyue,h015,formal,B1,4.0,0,False,18.841
 Ziyue,h015,formal,B2,2.0,1,False,18.841
-Ziyue,h015,formal,B2_CP,1.0,1,False,18.841
+Ziyue,h015,formal,B3,1.0,1,False,18.841
 Ziyue,h015,formal,Full,3.0,1,False,18.841
 Ziyue,h052,style,B1,4.0,0,False,201.66
 Ziyue,h052,style,B2,3.0,1,False,201.66
-Ziyue,h052,style,B2_CP,1.0,1,False,201.66
+Ziyue,h052,style,B3,1.0,1,False,201.66
 Ziyue,h052,style,Full,2.0,1,False,201.66
 Ziyue,h001,weather,B1,1.0,1,False,18.218
 Ziyue,h001,weather,B2,4.0,1,False,18.218
-Ziyue,h001,weather,B2_CP,2.0,1,False,18.218
+Ziyue,h001,weather,B3,2.0,1,False,18.218
 Ziyue,h001,weather,Full,3.0,1,False,18.218
 Ziyue,h017,anchor,B1,1.0,0,False,48.287
 Ziyue,h017,anchor,B2,4.0,1,False,48.287
-Ziyue,h017,anchor,B2_CP,2.0,1,False,48.287
+Ziyue,h017,anchor,B3,2.0,1,False,48.287
 Ziyue,h017,anchor,Full,3.0,1,False,48.287
 Ziyue,h031,style,B1,1.0,1,False,29.686
 Ziyue,h031,style,B2,4.0,1,False,29.686
-Ziyue,h031,style,B2_CP,3.0,1,False,29.686
+Ziyue,h031,style,B3,3.0,1,False,29.686
 Ziyue,h031,style,Full,2.0,1,False,29.686
 Ziyue,h019,weather,B1,4.0,1,False,41.103
 Ziyue,h019,weather,B2,1.0,1,False,41.103
-Ziyue,h019,weather,B2_CP,2.5,1,True,41.103
+Ziyue,h019,weather,B3,2.5,1,True,41.103
 Ziyue,h019,weather,Full,2.5,1,True,41.103
 Ziyue,h125,anchor,B1,4.0,0,False,44.811
 Ziyue,h125,anchor,B2,2.0,1,False,44.811
-Ziyue,h125,anchor,B2_CP,3.0,1,False,44.811
+Ziyue,h125,anchor,B3,3.0,1,False,44.811
 Ziyue,h125,anchor,Full,1.0,1,False,44.811
 Ziyue,h099,color,B1,2.0,1,False,30.13
 Ziyue,h099,color,B2,1.0,1,False,30.13
-Ziyue,h099,color,B2_CP,4.0,1,False,30.13
+Ziyue,h099,color,B3,4.0,1,False,30.13
 Ziyue,h099,color,Full,3.0,1,False,30.13
 Ziyue,h086,daily,B1,4.0,1,False,28.201
 Ziyue,h086,daily,B2,3.0,1,False,28.201
-Ziyue,h086,daily,B2_CP,2.0,1,False,28.201
+Ziyue,h086,daily,B3,2.0,1,False,28.201
 Ziyue,h086,daily,Full,1.0,1,False,28.201
 Ziyue,h070,color,B1,1.5,1,True,44.992
 Ziyue,h070,color,B2,1.5,1,True,44.992
-Ziyue,h070,color,B2_CP,3.5,1,True,44.992
+Ziyue,h070,color,B3,3.5,1,True,44.992
 Ziyue,h070,color,Full,3.5,1,True,44.992
 Ziyue,h092,style,B1,1.0,1,False,29.185
 Ziyue,h092,style,B2,2.0,1,False,29.185
-Ziyue,h092,style,B2_CP,4.0,1,False,29.185
+Ziyue,h092,style,B3,4.0,1,False,29.185
 Ziyue,h092,style,Full,3.0,1,False,29.185
 Ziyue,h094,daily,B1,4.0,1,False,29.49
 Ziyue,h094,daily,B2,2.0,1,False,29.49
-Ziyue,h094,daily,B2_CP,3.0,1,False,29.49
+Ziyue,h094,daily,B3,3.0,1,False,29.49
 Ziyue,h094,daily,Full,1.0,1,False,29.49
 Ziyue,h141,color,B1,1.0,1,False,19.006
 Ziyue,h141,color,B2,4.0,1,False,19.006
-Ziyue,h141,color,B2_CP,2.5,1,True,19.006
+Ziyue,h141,color,B3,2.5,1,True,19.006
 Ziyue,h141,color,Full,2.5,1,True,19.006
 Ziyue,h039,color,B1,4.0,0,False,41.415
 Ziyue,h039,color,B2,1.0,1,False,41.415
-Ziyue,h039,color,B2_CP,3.0,1,False,41.415
+Ziyue,h039,color,B3,3.0,1,False,41.415
 Ziyue,h039,color,Full,2.0,1,False,41.415
 Ziyue,h063,style,B1,1.0,1,False,24.496
 Ziyue,h063,style,B2,2.0,1,False,24.496
-Ziyue,h063,style,B2_CP,3.0,1,False,24.496
+Ziyue,h063,style,B3,3.0,1,False,24.496
 Ziyue,h063,style,Full,4.0,1,False,24.496
 Ziyue,h093,weather,B1,4.0,1,False,35.677
 Ziyue,h093,weather,B2,1.0,1,False,35.677
-Ziyue,h093,weather,B2_CP,3.0,1,False,35.677
+Ziyue,h093,weather,B3,3.0,1,False,35.677
 Ziyue,h093,weather,Full,2.0,1,False,35.677
 Ziyue,h137,weather,B1,3.0,1,False,15.279
 Ziyue,h137,weather,B2,2.0,1,False,15.279
-Ziyue,h137,weather,B2_CP,1.0,1,False,15.279
+Ziyue,h137,weather,B3,1.0,1,False,15.279
 Ziyue,h137,weather,Full,4.0,1,False,15.279
 Ziyue,h119,style,B1,3.0,1,False,27.99
 Ziyue,h119,style,B2,1.0,1,False,27.99
-Ziyue,h119,style,B2_CP,4.0,1,False,27.99
+Ziyue,h119,style,B3,4.0,1,False,27.99
 Ziyue,h119,style,Full,2.0,1,False,27.99
 Ziyue,h029,daily,B1,4.0,0,False,18.047
 Ziyue,h029,daily,B2,2.0,1,False,18.047
-Ziyue,h029,daily,B2_CP,3.0,1,False,18.047
+Ziyue,h029,daily,B3,3.0,1,False,18.047
 Ziyue,h029,daily,Full,1.0,1,False,18.047
 Ziyue,h126,style,B1,4.0,1,False,26.858
 Ziyue,h126,style,B2,3.0,1,False,26.858
-Ziyue,h126,style,B2_CP,2.0,1,False,26.858
+Ziyue,h126,style,B3,2.0,1,False,26.858
 Ziyue,h126,style,Full,1.0,1,False,26.858
 Ziyue,h071,formal,B1,4.0,0,False,25.064
 Ziyue,h071,formal,B2,1.0,1,False,25.064
-Ziyue,h071,formal,B2_CP,3.0,1,False,25.064
+Ziyue,h071,formal,B3,3.0,1,False,25.064
 Ziyue,h071,formal,Full,2.0,1,False,25.064
 Ziyue,h005,daily,B1,4.0,0,False,21.39
 Ziyue,h005,daily,B2,1.0,1,False,21.39
-Ziyue,h005,daily,B2_CP,2.0,1,False,21.39
+Ziyue,h005,daily,B3,2.0,1,False,21.39
 Ziyue,h005,daily,Full,3.0,1,False,21.39
 Ziyue,h041,formal,B1,4.0,0,False,33.498
 Ziyue,h041,formal,B2,1.0,1,False,33.498
-Ziyue,h041,formal,B2_CP,2.0,1,False,33.498
+Ziyue,h041,formal,B3,2.0,1,False,33.498
 Ziyue,h041,formal,Full,3.0,1,False,33.498
 Ziyue,h023,anchor,B1,1.0,1,False,18.427
 Ziyue,h023,anchor,B2,2.0,1,False,18.427
-Ziyue,h023,anchor,B2_CP,4.0,1,False,18.427
+Ziyue,h023,anchor,B3,4.0,1,False,18.427
 Ziyue,h023,anchor,Full,3.0,1,False,18.427
 Ziyue,h020,anchor,B1,1.0,1,False,23.446
 Ziyue,h020,anchor,B2,3.0,1,False,23.446
-Ziyue,h020,anchor,B2_CP,2.0,1,False,23.446
+Ziyue,h020,anchor,B3,2.0,1,False,23.446
 Ziyue,h020,anchor,Full,4.0,1,False,23.446
 Ziyue,h124,formal,B1,1.0,1,False,53.178
 Ziyue,h124,formal,B2,3.0,1,False,53.178
-Ziyue,h124,formal,B2_CP,2.0,1,False,53.178
+Ziyue,h124,formal,B3,2.0,1,False,53.178
 Ziyue,h124,formal,Full,4.0,0,False,53.178
 Ziyue,h038,anchor,B1,4.0,0,False,23.032
 Ziyue,h038,anchor,B2,2.0,1,False,23.032
-Ziyue,h038,anchor,B2_CP,1.0,1,False,23.032
+Ziyue,h038,anchor,B3,1.0,1,False,23.032
 Ziyue,h038,anchor,Full,3.0,1,False,23.032
 Ziyue,h143,daily,B1,4.0,1,False,50.904
 Ziyue,h143,daily,B2,3.0,1,False,50.904
-Ziyue,h143,daily,B2_CP,2.0,1,False,50.904
+Ziyue,h143,daily,B3,2.0,1,False,50.904
 Ziyue,h143,daily,Full,1.0,1,False,50.904
 Ziyue,h026,style,B1,1.0,1,False,29.7
 Ziyue,h026,style,B2,4.0,1,False,29.7
-Ziyue,h026,style,B2_CP,2.0,1,False,29.7
+Ziyue,h026,style,B3,2.0,1,False,29.7
 Ziyue,h026,style,Full,3.0,1,False,29.7
 Ziyue,h079,daily,B1,1.0,1,False,11.324
 Ziyue,h079,daily,B2,3.0,1,False,11.324
-Ziyue,h079,daily,B2_CP,4.0,1,False,11.324
+Ziyue,h079,daily,B3,4.0,1,False,11.324
 Ziyue,h079,daily,Full,2.0,1,False,11.324
 Ziyue,h060,weather,B1,1.0,1,False,30.835
 Ziyue,h060,weather,B2,3.0,1,False,30.835
-Ziyue,h060,weather,B2_CP,2.0,1,False,30.835
+Ziyue,h060,weather,B3,2.0,1,False,30.835
 Ziyue,h060,weather,Full,4.0,1,False,30.835
 Ziyue,h036,color,B1,4.0,1,False,34.116
 Ziyue,h036,color,B2,3.0,1,False,34.116
-Ziyue,h036,color,B2_CP,2.0,1,False,34.116
+Ziyue,h036,color,B3,2.0,1,False,34.116
 Ziyue,h036,color,Full,1.0,1,False,34.116
 Ziyue,h009,color,B1,4.0,1,False,21.826
 Ziyue,h009,color,B2,1.0,1,False,21.826
-Ziyue,h009,color,B2_CP,2.0,1,False,21.826
+Ziyue,h009,color,B3,2.0,1,False,21.826
 Ziyue,h009,color,Full,3.0,1,False,21.826
 Ziyue,h084,formal,B1,3.0,1,False,11.573
 Ziyue,h084,formal,B2,4.0,1,False,11.573
-Ziyue,h084,formal,B2_CP,1.5,1,True,11.573
+Ziyue,h084,formal,B3,1.5,1,True,11.573
 Ziyue,h084,formal,Full,1.5,1,True,11.573
 Ziyue,h129,color,B1,4.0,1,False,15.952
 Ziyue,h129,color,B2,2.0,1,False,15.952
-Ziyue,h129,color,B2_CP,3.0,1,False,15.952
+Ziyue,h129,color,B3,3.0,1,False,15.952
 Ziyue,h129,color,Full,1.0,1,False,15.952
 Ziyue,h066,weather,B1,1.0,0,False,24.66
 Ziyue,h066,weather,B2,4.0,1,False,24.66
-Ziyue,h066,weather,B2_CP,2.0,1,False,24.66
+Ziyue,h066,weather,B3,2.0,1,False,24.66
 Ziyue,h066,weather,Full,3.0,1,False,24.66
 Ziyue,h008,formal,B1,3.0,1,False,15.64
 Ziyue,h008,formal,B2,1.0,1,False,15.64
-Ziyue,h008,formal,B2_CP,2.0,1,False,15.64
+Ziyue,h008,formal,B3,2.0,1,False,15.64
 Ziyue,h008,formal,Full,4.0,1,False,15.64
 Ziyue,h076,anchor,B1,4.0,0,False,14.878
 Ziyue,h076,anchor,B2,2.0,1,False,14.878
-Ziyue,h076,anchor,B2_CP,3.0,1,False,14.878
+Ziyue,h076,anchor,B3,3.0,1,False,14.878
 Ziyue,h076,anchor,Full,1.0,1,False,14.878
 Ziyue,h004,daily,B1,4.0,1,False,11.453
 Ziyue,h004,daily,B2,1.0,1,False,11.453
-Ziyue,h004,daily,B2_CP,3.0,1,False,11.453
+Ziyue,h004,daily,B3,3.0,1,False,11.453
 Ziyue,h004,daily,Full,2.0,1,False,11.453
 Ziyue,h010,formal,B1,2.0,1,False,18.164
 Ziyue,h010,formal,B2,3.0,1,False,18.164
-Ziyue,h010,formal,B2_CP,4.0,1,False,18.164
+Ziyue,h010,formal,B3,4.0,1,False,18.164
 Ziyue,h010,formal,Full,1.0,1,False,18.164
 Ziyue,h077,daily,B1,1.0,1,False,10.5
 Ziyue,h077,daily,B2,2.0,1,False,10.5
-Ziyue,h077,daily,B2_CP,3.0,1,False,10.5
+Ziyue,h077,daily,B3,3.0,1,False,10.5
 Ziyue,h077,daily,Full,4.0,1,False,10.5
 Ziyue,h081,style,B1,2.0,1,False,16.479
 Ziyue,h081,style,B2,1.0,1,False,16.479
-Ziyue,h081,style,B2_CP,4.0,1,False,16.479
+Ziyue,h081,style,B3,4.0,1,False,16.479
 Ziyue,h081,style,Full,3.0,1,False,16.479
 Ziyue,h108,color,B1,1.0,1,False,22.853
 Ziyue,h108,color,B2,4.0,0,False,22.853
-Ziyue,h108,color,B2_CP,3.0,1,False,22.853
+Ziyue,h108,color,B3,3.0,1,False,22.853
 Ziyue,h108,color,Full,2.0,1,False,22.853
 Ziyue,h082,weather,B1,4.0,1,False,13.478
 Ziyue,h082,weather,B2,1.0,1,False,13.478
-Ziyue,h082,weather,B2_CP,2.0,1,False,13.478
+Ziyue,h082,weather,B3,2.0,1,False,13.478
 Ziyue,h082,weather,Full,3.0,1,False,13.478
 Ziyue,h062,style,B1,3.0,1,False,13.791
 Ziyue,h062,style,B2,4.0,0,False,13.791
-Ziyue,h062,style,B2_CP,1.0,1,False,13.791
+Ziyue,h062,style,B3,1.0,1,False,13.791
 Ziyue,h062,style,Full,2.0,1,False,13.791
 Ziyue,h059,weather,B1,1.0,1,False,27.212
 Ziyue,h059,weather,B2,3.0,1,False,27.212
-Ziyue,h059,weather,B2_CP,4.0,1,False,27.212
+Ziyue,h059,weather,B3,4.0,1,False,27.212
 Ziyue,h059,weather,Full,2.0,1,False,27.212
