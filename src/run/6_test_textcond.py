@@ -8,13 +8,13 @@ negatives and vs relevance negatives, for
   - one or more text-conditioned models (--checkpoint name=path ...).
 All models are scored on exactly the same examples.
 
-Test pairs: --test_jsonl (e.g. data/pairs/title/pairs_title_test.jsonl.gz, the
+Test pairs: --test_jsonl (e.g. data/test/test_2000_v2.jsonl.gz, the
 team's shared test queries) or, without it, Polyvore titles of the test split.
 
 Usage:
-  python -m src.run.6_test_textcond --test_jsonl data/pairs/title/pairs_title_test.jsonl.gz \
+  python -m src.run.6_test_textcond --test_jsonl data/test/test_2000_v2.jsonl.gz \
       --cp_checkpoint <epoch_44.pth> --checkpoint v1=<textcond_v1/best.pth> v2=<textcond_v2_llm/best.pth> \
-      --max_swap 2 --max_sim 0.75 --out_name pairs_title_test
+      --max_swap 2 --max_sim 0.75 --out_name test_2000_v2
 """
 import json
 import os

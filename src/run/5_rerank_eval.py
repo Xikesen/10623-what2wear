@@ -1,6 +1,6 @@
 """Main comparison on the test split: B1, B3 and the text-conditioned selector.
 
-Queries: --queries_jsonl (e.g. data/pairs/title/pairs_title_test.jsonl.gz, the
+Queries: --queries_jsonl (e.g. data/test/test_2000_v2.jsonl.gz, the
 team's shared test queries: one request and its cleaned ground-truth outfit per
 line) or, without it, the usable Polyvore titles of the test split as in
 4_baseline_b1.py. n_queries of them are sampled with a fixed seed, so every

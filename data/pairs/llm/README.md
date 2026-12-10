@@ -9,7 +9,6 @@ deduplicated. Use it to train `s(q, O) = σ(f([t_task; W q; e_1..e_k]))` as in t
 |---|---:|---:|---|
 | `pairs_llm_train.jsonl.gz` | 61,929 | 22,689 | training |
 | `pairs_llm_valid.jsonl.gz` | 6,057 | 2,126 | validation (train and valid outfits are disjoint) |
-| `ablation_llm_train.jsonl.gz` | 8,850 | 8,850 | only for the data-source ablation; ignore otherwise |
 
 ## A line
 
@@ -74,8 +73,8 @@ items of the training outfits.
   similarity threshold lowers such false relevance negatives but does not remove them.
 - **Sanity check after training**: the model should separate positives from relevance negatives more clearly on
   `kind == "anchor"` requests than on `kind == "style"` ones.
-- **Evaluate on unseen requests**: `../title/pairs_title_test.jsonl.gz` (test outfits with real titles) and the 150
+- **Evaluate on unseen requests**: `data/test/test_2000_v2.jsonl.gz` (test outfits) and the 150
   hand-written requests. LLM requests are machine-written, so validation on them alone is optimistic.
 
-Other sources: `../template/` (items named literally) and `../title/` (Polyvore titles); overview in `../README.md`.
+Overview in `../README.md`.
 How the pairs were built: `Results/planner/planner_progress.html`. Questions: Xinyu.

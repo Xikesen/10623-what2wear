@@ -31,7 +31,6 @@ The selector is built on our replication of OutfitTransformer ([Sarkar et al., W
 | Main comparison: B1 vs. B3 vs. text-conditioned selector | Done (Ziyue) |
 | Request-plan training pairs (61,929, LLM-written requests) | Done (Xinyu) |
 | LoRA planner (Qwen2.5-3B) and B2 (prompted planner) | Done (Xinyu) |
-| Planner data-source ablation (LLM requests / templates / titles) | Done (Xinyu) |
 | Request-outfit pairs in this repository (`data/pairs/`) | Done (Xinyu) |
 | 150 hand-written test requests (`data/pairs/human/outfit_requests.txt`) | Done (Ziyue) |
 | Planner scripts in this repository | Next (Xinyu; currently on NERSC) |
@@ -106,9 +105,9 @@ On 500 validation requests (the system samples at T = 0.7):
 | Distinct item descriptions | | 0.18\* | 0.74 | 0.88 |
 | Anchor item kept (148 requests naming an item) | 83% | 93% | 89% | |
 
-\*Measured on 1,000 test titles: greedy decoding repeats an average item ("black white striped crop top" in 516 plans), so the system samples at T = 0.7. On the 1,000 test titles B2 writes 10.1% valid plans (slot F1 0.58) and the greedy LoRA planner 100% (0.76).
+\*Measured on 1,000 held-out test outfits: greedy decoding repeats an average item ("black white striped crop top" in 516 plans), so the system samples at T = 0.7.
 
-A data-source ablation (three LoRA runs on the same 8,850 outfits, one request source each) shows that plan structure barely depends on the source, but a planner trained on outfit titles keeps only about half of the items a request names, because titles rarely name items. Known limits: requests that name several items, formal occasions (Polyvore outfits are young and casual), and a few product names that survive cleaning. Retrieval metrics for B2 and the planner (plans -> FashionCLIP -> Recall@10, judge compatibility) are next.
+Known limits: requests that name several items, formal occasions (Polyvore outfits are young and casual), and a few product names that survive cleaning. Retrieval metrics for B2 and the planner (plans -> FashionCLIP -> Recall@10, judge compatibility) are next.
 
 ## Final evaluation (Dec 2026)
 

@@ -1,6 +1,6 @@
 """Train the outfit prior (generative model: request + planned slots -> item image embeddings).
 
-Data: Xinyu's request -> outfit pairs (train files only; validation on llm + title valid).
+Data: Xinyu's LLM-written request -> outfit pairs (train file; validation on the llm valid file).
 Targets: FashionCLIP image embeddings of the outfit's items. Conditions: FashionCLIP
 text embeddings of the request and of each slot's cleaned item name (the planner's
 output format). Condition dropout trains the description-free branch (used with oracle

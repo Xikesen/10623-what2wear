@@ -1,0 +1,1692 @@
+{
+  "summary": {
+    "k": 10,
+    "retrieve_plans": "b2",
+    "ot_ckpt": "/global/cfs/cdirs/m3578/xinyu/w2w_work/checkpoints/outfit-transformer/compatibillity_clip_best.pth",
+    "planner": "/global/cfs/cdirs/m3578/xinyu/w2w_work/checkpoints/planner/planner_lora_llm/final",
+    "temperature": 0.7,
+    "n_requests": 19,
+    "requests_where_ot_changed_something": 1.0,
+    "mean_items_changed": 3.3684210526315788,
+    "mean_share_changed": 0.850877192982456,
+    "clip_top1_ot_rank_median": 3829.0,
+    "mean_retrieval_rank_of_ot_pick": 5.12,
+    "mean_logit_clip_top1": 0.6180596006544012,
+    "mean_logit_ot_best": 9.883368040386,
+    "mean_sim_clip_top1": 0.35189279011989893,
+    "mean_sim_ot_best": 0.34428594758113223
+  },
+  "requests": [
+    {
+      "n": 1,
+      "request": "black leather jacket, white tee and ripped skinny jeans with chelsea boots",
+      "plan": {
+        "tops": "white tee",
+        "bottoms": "ripped skinny jeans",
+        "outerwear": "black leather jacket",
+        "shoes": "chelsea boots"
+      },
+      "queries": {
+        "tops": "white tee",
+        "bottoms": "ripped skinny jeans",
+        "shoes": "chelsea boots",
+        "bags": "black leather jacket, white tee and ripped skinny jeans with chelsea boots bags"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "144668297",
+          "156413429",
+          "91621967",
+          "181904065"
+        ],
+        "logit": 0.7506997585296631,
+        "ot_rank": 5981
+      },
+      "ot_best": {
+        "items": [
+          "164324557",
+          "118663917",
+          "94080551",
+          "212877983"
+        ],
+        "logit": 9.604186058044434,
+        "retrieval_rank": {
+          "tops": 4,
+          "bottoms": 6,
+          "shoes": 10,
+          "bags": 7
+        },
+        "mean_sim": 0.3145630732178688
+      },
+      "clip_top1_mean_sim": 0.3296095058321953,
+      "n_changed": 4,
+      "ot_top5_retrieval_ranks": [
+        [
+          4,
+          6,
+          10,
+          7
+        ],
+        [
+          4,
+          6,
+          1,
+          7
+        ],
+        [
+          4,
+          6,
+          10,
+          10
+        ],
+        [
+          4,
+          6,
+          10,
+          3
+        ],
+        [
+          4,
+          4,
+          10,
+          10
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "request": "an outfit built around a red satin midi dress for a cocktail party",
+      "plan": {
+        "all-body": "red satin midi dress",
+        "shoes": "nude strappy heels",
+        "bags": "clutch purse",
+        "jewellery": "diamond stud earrings",
+        "accessories": "gold chain bracelet",
+        "sunglasses": "tortoiseshell sunglasses"
+      },
+      "queries": {
+        "all-body": "red satin midi dress",
+        "shoes": "nude strappy heels",
+        "bags": "clutch purse"
+      },
+      "slots": [
+        "all-body",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 1000,
+      "clip_top1": {
+        "items": [
+          "66122310",
+          "81549989",
+          "215381451"
+        ],
+        "logit": -0.8913635611534119,
+        "ot_rank": 507
+      },
+      "ot_best": {
+        "items": [
+          "194642547",
+          "81549989",
+          "70700474"
+        ],
+        "logit": 10.779776573181152,
+        "retrieval_rank": {
+          "all-body": 6,
+          "shoes": 1,
+          "bags": 8
+        },
+        "mean_sim": 0.3574202557404836
+      },
+      "clip_top1_mean_sim": 0.3656054735183716,
+      "n_changed": 2,
+      "ot_top5_retrieval_ranks": [
+        [
+          6,
+          1,
+          8
+        ],
+        [
+          10,
+          6,
+          7
+        ],
+        [
+          10,
+          1,
+          8
+        ],
+        [
+          4,
+          1,
+          8
+        ],
+        [
+          6,
+          9,
+          8
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "request": "a vintage casual look for an autumn date, with a brown jacket",
+      "plan": {
+        "tops": "sweater vest",
+        "bottoms": "high-waisted jeans",
+        "outerwear": "brown leather jacket",
+        "shoes": "ankle boots",
+        "bags": "crossbody bag",
+        "hats": "fedora",
+        "jewellery": "pearl necklace",
+        "accessories": "belt",
+        "sunglasses": "tortoiseshell",
+        "scarves": "cable knit"
+      },
+      "queries": {
+        "tops": "sweater vest",
+        "bottoms": "high-waisted jeans",
+        "shoes": "ankle boots",
+        "bags": "crossbody bag"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "159084172",
+          "92334447",
+          "115219959",
+          "129693057"
+        ],
+        "logit": 9.686114311218262,
+        "ot_rank": 9
+      },
+      "ot_best": {
+        "items": [
+          "159084172",
+          "114215302",
+          "115219959",
+          "183081357"
+        ],
+        "logit": 10.650288581848145,
+        "retrieval_rank": {
+          "tops": 1,
+          "bottoms": 2,
+          "shoes": 1,
+          "bags": 9
+        },
+        "mean_sim": 0.3510010167956352
+      },
+      "clip_top1_mean_sim": 0.3536299020051956,
+      "n_changed": 2,
+      "ot_top5_retrieval_ranks": [
+        [
+          1,
+          2,
+          1,
+          9
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          9
+        ],
+        [
+          1,
+          1,
+          1,
+          9
+        ],
+        [
+          1,
+          3,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "request": "job interview at a law firm, I want to wear a navy blazer",
+      "plan": {
+        "tops": "button-up shirt",
+        "bottoms": "tailored trousers",
+        "all-body": "navy blazer",
+        "outerwear": "navy blazer",
+        "shoes": "loafers",
+        "bags": "leather briefcase",
+        "jewellery": "silver watch",
+        "accessories": "belt",
+        "sunglasses": "tortoiseshell"
+      },
+      "queries": {
+        "tops": "button-up shirt",
+        "bottoms": "tailored trousers",
+        "shoes": "loafers",
+        "bags": "leather briefcase"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "129287946",
+          "156832894",
+          "171103172",
+          "141507251"
+        ],
+        "logit": -2.875931978225708,
+        "ot_rank": 6207
+      },
+      "ot_best": {
+        "items": [
+          "17472673",
+          "180938243",
+          "99506632",
+          "98000116"
+        ],
+        "logit": 8.42074966430664,
+        "retrieval_rank": {
+          "tops": 8,
+          "bottoms": 6,
+          "shoes": 9,
+          "bags": 3
+        },
+        "mean_sim": 0.33778925240039825
+      },
+      "clip_top1_mean_sim": 0.3473677411675453,
+      "n_changed": 4,
+      "ot_top5_retrieval_ranks": [
+        [
+          8,
+          6,
+          9,
+          3
+        ],
+        [
+          8,
+          6,
+          9,
+          8
+        ],
+        [
+          8,
+          6,
+          10,
+          3
+        ],
+        [
+          4,
+          3,
+          8,
+          4
+        ],
+        [
+          4,
+          3,
+          8,
+          5
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "request": "beach vacation in Hawaii, linen and flat sandals",
+      "plan": {
+        "tops": "linen sundress",
+        "outerwear": "linen wrap-around",
+        "shoes": "flat sandals",
+        "bags": "woven straw tote",
+        "hats": "floppy sun hat",
+        "jewellery": "layered pearl necklaces",
+        "accessories": "flip flops",
+        "sunglasses": "tortoiseshell shades",
+        "scarves": "floral print scarf"
+      },
+      "queries": {
+        "tops": "linen sundress",
+        "bottoms": "beach vacation in Hawaii, linen and flat sandals bottoms",
+        "shoes": "flat sandals",
+        "bags": "woven straw tote"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "26556445",
+          "209503243",
+          "177046694",
+          "208850817"
+        ],
+        "logit": 5.805916786193848,
+        "ot_rank": 2463
+      },
+      "ot_best": {
+        "items": [
+          "178790218",
+          "212150272",
+          "209589235",
+          "208850817"
+        ],
+        "logit": 13.01242733001709,
+        "retrieval_rank": {
+          "tops": 5,
+          "bottoms": 3,
+          "shoes": 5,
+          "bags": 1
+        },
+        "mean_sim": 0.33458270132541656
+      },
+      "clip_top1_mean_sim": 0.34536443650722504,
+      "n_changed": 3,
+      "ot_top5_retrieval_ranks": [
+        [
+          5,
+          3,
+          5,
+          1
+        ],
+        [
+          5,
+          3,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          5,
+          1
+        ],
+        [
+          5,
+          3,
+          9,
+          1
+        ],
+        [
+          5,
+          3,
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "n": 6,
+      "request": "something cute",
+      "plan": {
+        "tops": "Sweet floral ruffle blouse",
+        "bottoms": "High-waisted denim shorts",
+        "all-body": "Flowy A-line skirt dress",
+        "outerwear": "Chunky knit cardigan",
+        "shoes": "Ankle booties",
+        "bags": "Crossbody clutch",
+        "hats": "Cropped beret",
+        "jewellery": "Stud earrings",
+        "accessories": "Leather belt",
+        "sunglasses": "Round cat-eye shades",
+        "scarves": "Soft floral scarf"
+      },
+      "queries": {
+        "tops": "Sweet floral ruffle blouse",
+        "bottoms": "High-waisted denim shorts",
+        "shoes": "Ankle booties",
+        "bags": "Crossbody clutch"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "209047569",
+          "97745452",
+          "202943882",
+          "174152315"
+        ],
+        "logit": -4.597419261932373,
+        "ot_rank": 6562
+      },
+      "ot_best": {
+        "items": [
+          "176875615",
+          "97745452",
+          "157665866",
+          "173478781"
+        ],
+        "logit": 4.851941108703613,
+        "retrieval_rank": {
+          "tops": 4,
+          "bottoms": 1,
+          "shoes": 8,
+          "bags": 8
+        },
+        "mean_sim": 0.35057687759399414
+      },
+      "clip_top1_mean_sim": 0.35695261508226395,
+      "n_changed": 3,
+      "ot_top5_retrieval_ranks": [
+        [
+          4,
+          1,
+          8,
+          8
+        ],
+        [
+          10,
+          1,
+          9,
+          7
+        ],
+        [
+          4,
+          1,
+          8,
+          6
+        ],
+        [
+          4,
+          1,
+          8,
+          9
+        ],
+        [
+          6,
+          1,
+          8,
+          8
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "request": "what should I wear to a summer wedding?",
+      "plan": {
+        "tops": "floral ruffle blouse",
+        "bottoms": "high-waisted linen skirt",
+        "all-body": "empire-line chiffon dress",
+        "outerwear": "lightweight cotton cardigan",
+        "shoes": "strappy sandals",
+        "bags": "woven clutch",
+        "hats": "wide-brimmed straw hat",
+        "jewellery": "pearl necklace",
+        "accessories": "gold hoop earrings",
+        "scarves": "silk floral scarf"
+      },
+      "queries": {
+        "tops": "floral ruffle blouse",
+        "bottoms": "high-waisted linen skirt",
+        "shoes": "strappy sandals",
+        "bags": "woven clutch"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "201251409",
+          "106331023",
+          "77904939",
+          "174192462"
+        ],
+        "logit": 3.7978410720825195,
+        "ot_rank": 788
+      },
+      "ot_best": {
+        "items": [
+          "207995488",
+          "204426216",
+          "205410507",
+          "174192462"
+        ],
+        "logit": 12.307273864746094,
+        "retrieval_rank": {
+          "tops": 8,
+          "bottoms": 8,
+          "shoes": 6,
+          "bags": 1
+        },
+        "mean_sim": 0.3578301966190338
+      },
+      "clip_top1_mean_sim": 0.3643626198172569,
+      "n_changed": 3,
+      "ot_top5_retrieval_ranks": [
+        [
+          8,
+          8,
+          6,
+          1
+        ],
+        [
+          8,
+          5,
+          6,
+          1
+        ],
+        [
+          8,
+          5,
+          6,
+          9
+        ],
+        [
+          10,
+          8,
+          6,
+          2
+        ],
+        [
+          8,
+          8,
+          6,
+          9
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "request": "comfortable outfit for a long flight",
+      "plan": {
+        "tops": "lightweight cotton t-shirt",
+        "bottoms": "high-waisted linen pants",
+        "all-body": "flowy midi dress",
+        "outerwear": "quilted bomber jacket",
+        "shoes": "slip-on loafers",
+        "bags": "crossbody tote bag",
+        "hats": "fedora hat",
+        "jewellery": "stud earrings",
+        "accessories": "neck scarf",
+        "sunglasses": "wraparound shades"
+      },
+      "queries": {
+        "tops": "lightweight cotton t-shirt",
+        "bottoms": "high-waisted linen pants",
+        "shoes": "slip-on loafers",
+        "bags": "crossbody tote bag"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "209189620",
+          "196747203",
+          "150722440",
+          "166723596"
+        ],
+        "logit": -2.176131010055542,
+        "ot_rank": 3051
+      },
+      "ot_best": {
+        "items": [
+          "200207677",
+          "172706076",
+          "199935217",
+          "163085153"
+        ],
+        "logit": 10.16580867767334,
+        "retrieval_rank": {
+          "tops": 7,
+          "bottoms": 2,
+          "shoes": 6,
+          "bags": 4
+        },
+        "mean_sim": 0.33885300159454346
+      },
+      "clip_top1_mean_sim": 0.34952573478221893,
+      "n_changed": 4,
+      "ot_top5_retrieval_ranks": [
+        [
+          7,
+          2,
+          6,
+          4
+        ],
+        [
+          7,
+          2,
+          6,
+          10
+        ],
+        [
+          7,
+          2,
+          6,
+          1
+        ],
+        [
+          7,
+          6,
+          6,
+          4
+        ],
+        [
+          9,
+          2,
+          6,
+          4
+        ]
+      ]
+    },
+    {
+      "n": 9,
+      "request": "I want to look cool at a music festival",
+      "plan": {
+        "tops": "graphic tee",
+        "bottoms": "high-waisted denim shorts",
+        "all-body": "leather mini skirt & vest jumpsuit",
+        "outerwear": "bomber jacket",
+        "shoes": "combat boots",
+        "bags": "crossbody bag",
+        "hats": "bucket hat",
+        "jewellery": "layered necklaces",
+        "accessories": "studded belt",
+        "sunglasses": "oversized shades",
+        "scarves": "wide-brimmed fedora"
+      },
+      "queries": {
+        "tops": "graphic tee",
+        "bottoms": "high-waisted denim shorts",
+        "shoes": "combat boots",
+        "bags": "crossbody bag"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "201149642",
+          "97745452",
+          "2044188",
+          "129693057"
+        ],
+        "logit": 0.7629533410072327,
+        "ot_rank": 4700
+      },
+      "ot_best": {
+        "items": [
+          "163538506",
+          "160706489",
+          "2044188",
+          "63938332"
+        ],
+        "logit": 9.543732643127441,
+        "retrieval_rank": {
+          "tops": 8,
+          "bottoms": 4,
+          "shoes": 1,
+          "bags": 5
+        },
+        "mean_sim": 0.3420848324894905
+      },
+      "clip_top1_mean_sim": 0.3468819931149483,
+      "n_changed": 3,
+      "ot_top5_retrieval_ranks": [
+        [
+          8,
+          4,
+          1,
+          5
+        ],
+        [
+          8,
+          4,
+          1,
+          7
+        ],
+        [
+          8,
+          4,
+          7,
+          5
+        ],
+        [
+          8,
+          4,
+          1,
+          4
+        ],
+        [
+          8,
+          4,
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "n": 10,
+      "request": "first date at a cozy wine bar",
+      "plan": {
+        "tops": "simple silk blouse",
+        "bottoms": "high-waisted denim skirt",
+        "all-body": "cozy wool midi dress",
+        "outerwear": "leather biker jacket",
+        "shoes": "ankle booties",
+        "bags": "crossbody bag",
+        "hats": "fedora",
+        "jewellery": "stud earrings",
+        "accessories": "pearl necklace",
+        "sunglasses": "tortoiseshell shades",
+        "scarves": "cable knit scarf"
+      },
+      "queries": {
+        "tops": "simple silk blouse",
+        "bottoms": "high-waisted denim skirt",
+        "shoes": "ankle booties",
+        "bags": "crossbody bag"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "49577341",
+          "183310226",
+          "202943882",
+          "129693057"
+        ],
+        "logit": -1.377095103263855,
+        "ot_rank": 5481
+      },
+      "ot_best": {
+        "items": [
+          "151577251",
+          "173945838",
+          "143441666",
+          "113557409"
+        ],
+        "logit": 9.89383316040039,
+        "retrieval_rank": {
+          "tops": 4,
+          "bottoms": 2,
+          "shoes": 3,
+          "bags": 2
+        },
+        "mean_sim": 0.3520539030432701
+      },
+      "clip_top1_mean_sim": 0.35644908994436264,
+      "n_changed": 4,
+      "ot_top5_retrieval_ranks": [
+        [
+          4,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          2,
+          9,
+          2
+        ],
+        [
+          4,
+          7,
+          3,
+          2
+        ],
+        [
+          4,
+          8,
+          3,
+          2
+        ],
+        [
+          2,
+          2,
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "n": 11,
+      "request": "business casual for a tech office",
+      "plan": {
+        "tops": "button-down shirt",
+        "bottoms": "tailored trousers",
+        "all-body": "midi dress",
+        "outerwear": "blazer",
+        "shoes": "loafers",
+        "bags": "clutch",
+        "jewellery": "stud earrings",
+        "accessories": "belt",
+        "sunglasses": "tortoiseshell frames"
+      },
+      "queries": {
+        "tops": "button-down shirt",
+        "bottoms": "tailored trousers",
+        "shoes": "loafers",
+        "bags": "clutch"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "133482632",
+          "156832894",
+          "171103172",
+          "154880168"
+        ],
+        "logit": -3.6755740642547607,
+        "ot_rank": 3829
+      },
+      "ot_best": {
+        "items": [
+          "113744590",
+          "151631636",
+          "194951562",
+          "182337824"
+        ],
+        "logit": 6.8379950523376465,
+        "retrieval_rank": {
+          "tops": 10,
+          "bottoms": 3,
+          "shoes": 8,
+          "bags": 3
+        },
+        "mean_sim": 0.33351895213127136
+      },
+      "clip_top1_mean_sim": 0.34195200353860855,
+      "n_changed": 4,
+      "ot_top5_retrieval_ranks": [
+        [
+          10,
+          3,
+          8,
+          3
+        ],
+        [
+          10,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          8,
+          3,
+          8,
+          3
+        ],
+        [
+          3,
+          3,
+          8,
+          3
+        ]
+      ]
+    },
+    {
+      "n": 12,
+      "request": "rainy day sightseeing in London",
+      "plan": {
+        "tops": "light cotton blouse",
+        "bottoms": "wide-leg raincoat pants",
+        "all-body": "waterproof poncho dress",
+        "outerwear": "leather biker jacket",
+        "shoes": "rubber boots",
+        "bags": "tote bag with a rain cover",
+        "hats": "wide-brimmed rain hat",
+        "accessories": "wristlet with a coin purse",
+        "scarves": "colorful wool scarf"
+      },
+      "queries": {
+        "tops": "light cotton blouse",
+        "bottoms": "wide-leg raincoat pants",
+        "shoes": "rubber boots",
+        "bags": "tote bag with a rain cover"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "206857092",
+          "166866629",
+          "159440066",
+          "171186267"
+        ],
+        "logit": -4.7107954025268555,
+        "ot_rank": 7919
+      },
+      "ot_best": {
+        "items": [
+          "107722416",
+          "130975472",
+          "186534270",
+          "161055185"
+        ],
+        "logit": 10.25680923461914,
+        "retrieval_rank": {
+          "tops": 6,
+          "bottoms": 3,
+          "shoes": 2,
+          "bags": 9
+        },
+        "mean_sim": 0.33773745596408844
+      },
+      "clip_top1_mean_sim": 0.3487733229994774,
+      "n_changed": 4,
+      "ot_top5_retrieval_ranks": [
+        [
+          6,
+          3,
+          2,
+          9
+        ],
+        [
+          1,
+          3,
+          2,
+          9
+        ],
+        [
+          7,
+          3,
+          2,
+          9
+        ],
+        [
+          5,
+          3,
+          2,
+          9
+        ],
+        [
+          10,
+          3,
+          2,
+          9
+        ]
+      ]
+    },
+    {
+      "n": 13,
+      "request": "how do I style my white pleated midi skirt?",
+      "plan": {
+        "tops": "ruffled blouse",
+        "bottoms": "all-body white pleated midi skirt",
+        "outerwear": "denim jacket",
+        "shoes": "ankle booties",
+        "bags": "crossbody bag",
+        "accessories": "pearl necklace",
+        "sunglasses": "tortoiseshell sunglasses",
+        "scarves": "white silk scarf"
+      },
+      "queries": {
+        "tops": "ruffled blouse",
+        "bottoms": "all-body white pleated midi skirt",
+        "shoes": "ankle booties",
+        "bags": "crossbody bag"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "192607427",
+          "171311974",
+          "202943882",
+          "129693057"
+        ],
+        "logit": -0.7145987153053284,
+        "ot_rank": 1092
+      },
+      "ot_best": {
+        "items": [
+          "192607427",
+          "176706008",
+          "145337385",
+          "185870253"
+        ],
+        "logit": 7.190934181213379,
+        "retrieval_rank": {
+          "tops": 1,
+          "bottoms": 7,
+          "shoes": 10,
+          "bags": 10
+        },
+        "mean_sim": 0.35205474495887756
+      },
+      "clip_top1_mean_sim": 0.3591313064098358,
+      "n_changed": 3,
+      "ot_top5_retrieval_ranks": [
+        [
+          1,
+          7,
+          10,
+          10
+        ],
+        [
+          1,
+          7,
+          10,
+          2
+        ],
+        [
+          1,
+          7,
+          2,
+          2
+        ],
+        [
+          7,
+          7,
+          10,
+          10
+        ],
+        [
+          1,
+          7,
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "n": 14,
+      "request": "sporty look for running errands on the weekend",
+      "plan": {
+        "tops": "athletic tank top",
+        "bottoms": "high-waisted jogger pants",
+        "all-body": "sleeveless racerback sports bra top midi dress",
+        "outerwear": "cropped athletic jacket",
+        "shoes": "white\u8fd0\u52a8 sneaker",
+        "bags": "crossbody gym bag",
+        "hats": "beanie",
+        "accessories": "sporty headband",
+        "jewellery": "sporty bracelet"
+      },
+      "queries": {
+        "tops": "athletic tank top",
+        "bottoms": "high-waisted jogger pants",
+        "shoes": "white\u8fd0\u52a8 sneaker",
+        "bags": "crossbody gym bag"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "213940812",
+          "158097106",
+          "192276703",
+          "196900460"
+        ],
+        "logit": -1.6643186807632446,
+        "ot_rank": 4399
+      },
+      "ot_best": {
+        "items": [
+          "169155766",
+          "190868834",
+          "158292469",
+          "166428261"
+        ],
+        "logit": 9.999375343322754,
+        "retrieval_rank": {
+          "tops": 5,
+          "bottoms": 3,
+          "shoes": 6,
+          "bags": 3
+        },
+        "mean_sim": 0.34652402997016907
+      },
+      "clip_top1_mean_sim": 0.35250088572502136,
+      "n_changed": 4,
+      "ot_top5_retrieval_ranks": [
+        [
+          5,
+          3,
+          6,
+          3
+        ],
+        [
+          8,
+          3,
+          6,
+          3
+        ],
+        [
+          8,
+          7,
+          6,
+          3
+        ],
+        [
+          8,
+          6,
+          6,
+          3
+        ],
+        [
+          5,
+          7,
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "request": "holiday party at a friend's house in December",
+      "plan": {
+        "tops": "sequined blouse",
+        "bottoms": "fitted pencil skirt",
+        "all-body": "shimmering mermaid gown",
+        "outerwear": "velvet wrap coat",
+        "shoes": "glittery high heels",
+        "bags": "clutch purse",
+        "hats": "feathered tiara",
+        "jewellery": "diamond choker",
+        "accessories": "pearl earrings",
+        "scarves": "fur-lined wrap",
+        "sunglasses": "gold hoop frames"
+      },
+      "queries": {
+        "tops": "sequined blouse",
+        "bottoms": "fitted pencil skirt",
+        "shoes": "glittery high heels",
+        "bags": "clutch purse"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "38847214",
+          "175784867",
+          "163276904",
+          "215381451"
+        ],
+        "logit": -7.09849739074707,
+        "ot_rank": 9524
+      },
+      "ot_best": {
+        "items": [
+          "165195996",
+          "175784867",
+          "127506871",
+          "70700474"
+        ],
+        "logit": 10.058870315551758,
+        "retrieval_rank": {
+          "tops": 8,
+          "bottoms": 1,
+          "shoes": 5,
+          "bags": 8
+        },
+        "mean_sim": 0.3585185706615448
+      },
+      "clip_top1_mean_sim": 0.3655006065964699,
+      "n_changed": 3,
+      "ot_top5_retrieval_ranks": [
+        [
+          8,
+          1,
+          5,
+          8
+        ],
+        [
+          8,
+          10,
+          5,
+          2
+        ],
+        [
+          8,
+          1,
+          5,
+          2
+        ],
+        [
+          8,
+          1,
+          2,
+          8
+        ],
+        [
+          8,
+          1,
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "n": 16,
+      "request": "put together an outfit for a trip to the snowy mountains",
+      "plan": {
+        "tops": "cozy cotton sweater",
+        "bottoms": "fitted snow pants",
+        "all-body": "wool ski pantsuit",
+        "outerwear": "insulated parka coat",
+        "shoes": "waterproof boots",
+        "bags": "crossbody backpack",
+        "hats": "beanie",
+        "jewellery": "leather bracelet",
+        "accessories": "scarf",
+        "sunglasses": "polarized ski shades",
+        "scarves": "neck warmer"
+      },
+      "queries": {
+        "tops": "cozy cotton sweater",
+        "bottoms": "fitted snow pants",
+        "shoes": "waterproof boots",
+        "bags": "crossbody backpack"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "184384661",
+          "187570891",
+          "199676145",
+          "101542679"
+        ],
+        "logit": 5.037175178527832,
+        "ot_rank": 116
+      },
+      "ot_best": {
+        "items": [
+          "50397033",
+          "152338810",
+          "150801253",
+          "63823068"
+        ],
+        "logit": 7.81845235824585,
+        "retrieval_rank": {
+          "tops": 5,
+          "bottoms": 3,
+          "shoes": 8,
+          "bags": 8
+        },
+        "mean_sim": 0.33417725563049316
+      },
+      "clip_top1_mean_sim": 0.34208057820796967,
+      "n_changed": 4,
+      "ot_top5_retrieval_ranks": [
+        [
+          5,
+          3,
+          8,
+          8
+        ],
+        [
+          5,
+          1,
+          8,
+          8
+        ],
+        [
+          5,
+          3,
+          8,
+          6
+        ],
+        [
+          5,
+          6,
+          8,
+          8
+        ],
+        [
+          5,
+          1,
+          8,
+          6
+        ]
+      ]
+    },
+    {
+      "n": 17,
+      "request": "help me put together an old money style outfit",
+      "plan": {
+        "tops": "crisp white shirt",
+        "bottoms": "tailored navy wool trousers",
+        "all-body": "fitted grey wool pencil skirt",
+        "outerwear": "double-breasted black leather jacket",
+        "shoes": "patent leather oxford shoes",
+        "bags": "small leather tote bag",
+        "hats": "silk bowler hat",
+        "jewellery": "diamond stud earrings",
+        "accessories": "gold chain watch",
+        "scarves": "silk camel scarf"
+      },
+      "queries": {
+        "tops": "crisp white shirt",
+        "bottoms": "tailored navy wool trousers",
+        "shoes": "patent leather oxford shoes",
+        "bags": "small leather tote bag"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "112607179",
+          "211786017",
+          "146383557",
+          "183109012"
+        ],
+        "logit": -3.7056477069854736,
+        "ot_rank": 9385
+      },
+      "ot_best": {
+        "items": [
+          "103534801",
+          "168448079",
+          "69006362",
+          "182979352"
+        ],
+        "logit": 9.920025825500488,
+        "retrieval_rank": {
+          "tops": 7,
+          "bottoms": 3,
+          "shoes": 10,
+          "bags": 4
+        },
+        "mean_sim": 0.3513197973370552
+      },
+      "clip_top1_mean_sim": 0.36110590398311615,
+      "n_changed": 4,
+      "ot_top5_retrieval_ranks": [
+        [
+          7,
+          3,
+          10,
+          4
+        ],
+        [
+          5,
+          3,
+          1,
+          5
+        ],
+        [
+          5,
+          3,
+          1,
+          4
+        ],
+        [
+          5,
+          3,
+          10,
+          4
+        ],
+        [
+          5,
+          3,
+          9,
+          4
+        ]
+      ]
+    },
+    {
+      "n": 18,
+      "request": "design a Christmas outfit for a guy who lives alone",
+      "plan": {
+        "tops": "red flannel shirt",
+        "bottoms": "black jeans",
+        "all-body": "burgundy velvet jumpsuit",
+        "outerwear": "faux fur bomber jacket",
+        "shoes": "brown leather boots",
+        "bags": "black leather crossbody bag",
+        "hats": "red pom pom beanie",
+        "jewellery": "silver hoop earrings",
+        "accessories": "red leather belt",
+        "scarves": "white cashmere scarf",
+        "sunglasses": "black cat-eye sunglasses"
+      },
+      "queries": {
+        "tops": "red flannel shirt",
+        "bottoms": "black jeans",
+        "shoes": "brown leather boots",
+        "bags": "black leather crossbody bag"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "177602517",
+          "123524655",
+          "64599941",
+          "63938332"
+        ],
+        "logit": 9.201643943786621,
+        "ot_rank": 705
+      },
+      "ot_best": {
+        "items": [
+          "115738196",
+          "26780370",
+          "89163350",
+          "63938332"
+        ],
+        "logit": 12.991649627685547,
+        "retrieval_rank": {
+          "tops": 8,
+          "bottoms": 9,
+          "shoes": 8,
+          "bags": 1
+        },
+        "mean_sim": 0.34709571301937103
+      },
+      "clip_top1_mean_sim": 0.3546433821320534,
+      "n_changed": 3,
+      "ot_top5_retrieval_ranks": [
+        [
+          8,
+          9,
+          8,
+          1
+        ],
+        [
+          2,
+          9,
+          8,
+          1
+        ],
+        [
+          5,
+          9,
+          8,
+          1
+        ],
+        [
+          10,
+          9,
+          8,
+          1
+        ],
+        [
+          8,
+          2,
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 19,
+      "request": "I'm going to class at school today and it's winter, what should I wear?",
+      "plan": {
+        "tops": "sweater vest",
+        "bottoms": "fitted jeans",
+        "all-body": "knee-length wool dress",
+        "outerwear": "leather biker jacket",
+        "shoes": "ankle booties",
+        "bags": "crossbody bag",
+        "hats": "beret",
+        "jewellery": "stud earrings",
+        "accessories": "leather belt",
+        "sunglasses": "small metal frames",
+        "scarves": "chunky knit scarf"
+      },
+      "queries": {
+        "tops": "sweater vest",
+        "bottoms": "fitted jeans",
+        "shoes": "ankle booties",
+        "bags": "crossbody bag"
+      },
+      "slots": [
+        "tops",
+        "bottoms",
+        "shoes",
+        "bags"
+      ],
+      "n_outfits": 10000,
+      "clip_top1": {
+        "items": [
+          "159084172",
+          "98527017",
+          "202943882",
+          "129693057"
+        ],
+        "logit": 10.18816089630127,
+        "ot_rank": 55
+      },
+      "ot_best": {
+        "items": [
+          "159084172",
+          "16074819",
+          "142340582",
+          "113557409"
+        ],
+        "logit": 13.479863166809082,
+        "retrieval_rank": {
+          "tops": 1,
+          "bottoms": 7,
+          "shoes": 2,
+          "bags": 2
+        },
+        "mean_sim": 0.3437313735485077
+      },
+      "clip_top1_mean_sim": 0.34452591091394424,
+      "n_changed": 3,
+      "ot_top5_retrieval_ranks": [
+        [
+          1,
+          7,
+          2,
+          2
+        ],
+        [
+          7,
+          7,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          7,
+          7,
+          3,
+          2
+        ],
+        [
+          1,
+          7,
+          9,
+          2
+        ]
+      ]
+    }
+  ]
+}

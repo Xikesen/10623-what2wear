@@ -1,0 +1,424 @@
+{
+  "lora": {
+    "I'm going to class at school today and it's winter, what should I wear?": {
+      "raw": "tops: ribbed turtleneck sweater\nbottoms: high waist skinny jeans with ripped details\nouterwear: faux fur coat\nshoes: platform heel ankle boots black\nbags: metal embellished faux leather handbag",
+      "check": {
+        "valid": true,
+        "n_slots": 5,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "black leather jacket, white tee and ripped skinny jeans with chelsea boots": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 5,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "an outfit built around a red satin midi dress for a cocktail party": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 5,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "a vintage casual look for an autumn date, with a brown jacket": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 7,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "job interview at a law firm, I want to wear a navy blazer": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 6,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "beach vacation in Hawaii, linen and flat sandals": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 4,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "something cute": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 6,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "what should I wear to a summer wedding?": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 4,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "comfortable outfit for a long flight": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 5,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "I want to look cool at a music festival": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 5,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "first date at a cozy wine bar": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 5,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "business casual for a tech office": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 5,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "rainy day sightseeing in London": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 5,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "how do I style my white pleated midi skirt?": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 3,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "sporty look for running errands on the weekend": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 4,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "holiday party at a friend's house in December": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 5,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "put together an outfit for a trip to the snowy mountains": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 6,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "help me put together an old money style outfit": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 5,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "design a Christmas outfit for a guy who lives alone": {
+      "raw": null,
+      "check": {
+        "valid": true,
+        "n_slots": 5,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    }
+  },
+  "b2": {
+    "black leather jacket, white tee and ripped skinny jeans with chelsea boots": {
+      "raw": "tops: white tee\nbottoms: ripped skinny jeans\nall-body: \nouterwear: black leather jacket\nshoes: chelsea boots\nbags: \nhats: \njewellery: \naccessories: \nsunglasses: \nscarves:",
+      "check": {
+        "valid": true,
+        "n_slots": 4,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "an outfit built around a red satin midi dress for a cocktail party": {
+      "raw": "tops: none\nbottoms: none\nall-body: red satin midi dress\nouterwear: none\nshoes: nude strappy heels\nbags: clutch purse\nhats: none\njewellery: diamond stud earrings\naccessories: gold chain bracelet\nsunglasses: tortoiseshell sunglasses\nscarves: none",
+      "check": {
+        "valid": true,
+        "n_slots": 6,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "a vintage casual look for an autumn date, with a brown jacket": {
+      "raw": "tops: sweater vest\nbottoms: high-waisted jeans\nall-body: not required as jacket covers\nouterwear: brown leather jacket\nshoes: ankle boots\nbags: crossbody bag\nhats: fedora\njewellery: pearl necklace\naccessories: belt\nsunglasses: tortoiseshell\nscarves: cable knit",
+      "check": {
+        "valid": true,
+        "n_slots": 10,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "job interview at a law firm, I want to wear a navy blazer": {
+      "raw": "tops: button-up shirt\nbottoms: tailored trousers\nall-body: navy blazer\nouterwear: navy blazer\nshoes: loafers\nbags: leather briefcase\njewellery: silver watch\naccessories: belt\nsunglasses: tortoiseshell\nscarves: not needed",
+      "check": {
+        "valid": false,
+        "n_slots": 9,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "beach vacation in Hawaii, linen and flat sandals": {
+      "raw": "tops: linen sundress\nbottoms: not required (use all-body)\nouterwear: linen wrap-around\nshoes: flat sandals\nbags: woven straw tote\nhats: floppy sun hat\njewellery: layered pearl necklaces\naccessories: flip flops\nsunglasses: tortoiseshell shades\nscarves: floral print scarf",
+      "check": {
+        "valid": false,
+        "n_slots": 9,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "something cute": {
+      "raw": "tops: Sweet floral ruffle blouse\nbottoms: High-waisted denim shorts\nall-body: Flowy A-line skirt dress\nouterwear: Chunky knit cardigan\nshoes: Ankle booties\nbags: Crossbody clutch\nhats: Cropped beret\njewellery: Stud earrings\naccessories: Leather belt\nsunglasses: Round cat-eye shades\nscarves: Soft floral scarf",
+      "check": {
+        "valid": false,
+        "n_slots": 11,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "what should I wear to a summer wedding?": {
+      "raw": "tops: floral ruffle blouse\nbottoms: high-waisted linen skirt\nall-body: empire-line chiffon dress\nouterwear: lightweight cotton cardigan\nshoes: strappy sandals\nbags: woven clutch\nhats: wide-brimmed straw hat\njewellery: pearl necklace\naccessories: gold hoop earrings\nscarves: silk floral scarf",
+      "check": {
+        "valid": false,
+        "n_slots": 10,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "comfortable outfit for a long flight": {
+      "raw": "tops: lightweight cotton t-shirt\nbottoms: high-waisted linen pants\nall-body: flowy midi dress\nouterwear: quilted bomber jacket\nshoes: slip-on loafers\nbags: crossbody tote bag\nhats: fedora hat\njewellery: stud earrings\naccessories: neck scarf\nsunglasses: wraparound shades\nscarves: none",
+      "check": {
+        "valid": false,
+        "n_slots": 10,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "I want to look cool at a music festival": {
+      "raw": "tops: graphic tee\nbottoms: high-waisted denim shorts\nall-body: leather mini skirt & vest jumpsuit\nouterwear: bomber jacket\nshoes: combat boots\nbags: crossbody bag\nhats: bucket hat\njewellery: layered necklaces\naccessories: studded belt\nsunglasses: oversized shades\nscarves: wide-brimmed fedora",
+      "check": {
+        "valid": false,
+        "n_slots": 11,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "first date at a cozy wine bar": {
+      "raw": "tops: simple silk blouse\nbottoms: high-waisted denim skirt\nall-body: cozy wool midi dress\nouterwear: leather biker jacket\nshoes: ankle booties\nbags: crossbody bag\nhats: fedora\njewellery: stud earrings\naccessories: pearl necklace\nsunglasses: tortoiseshell shades\nscarves: cable knit scarf",
+      "check": {
+        "valid": false,
+        "n_slots": 11,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "business casual for a tech office": {
+      "raw": "tops: button-down shirt\nbottoms: tailored trousers\nall-body: midi dress\nouterwear: blazer\nshoes: loafers\nbags: clutch\njewellery: stud earrings\naccessories: belt\nscarves: none\nsunglasses: tortoiseshell frames",
+      "check": {
+        "valid": false,
+        "n_slots": 9,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "rainy day sightseeing in London": {
+      "raw": "tops: light cotton blouse\nbottoms: wide-leg raincoat pants\nall-body: waterproof poncho dress\nouterwear: leather biker jacket\nshoes: rubber boots\nbags: tote bag with a rain cover\nhats: wide-brimmed rain hat\naccessories: wristlet with a coin purse\nscarves: colorful wool scarf",
+      "check": {
+        "valid": false,
+        "n_slots": 9,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "how do I style my white pleated midi skirt?": {
+      "raw": "tops: ruffled blouse\nbottoms: all-body white pleated midi skirt\nouterwear: denim jacket\nshoes: ankle booties\nbags: crossbody bag\naccessories: pearl necklace\nsunglasses: tortoiseshell sunglasses\nscarves: white silk scarf",
+      "check": {
+        "valid": true,
+        "n_slots": 8,
+        "clash": false,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "sporty look for running errands on the weekend": {
+      "raw": "tops: athletic tank top\nbottoms: high-waisted jogger pants\nall-body: sleeveless racerback sports bra top midi dress\nouterwear: cropped athletic jacket\nshoes: white运动 sneaker\nbags: crossbody gym bag\nhats: beanie\naccessories: sporty headband\njewellery: sporty bracelet\nscarves: none",
+      "check": {
+        "valid": false,
+        "n_slots": 9,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": false
+      }
+    },
+    "holiday party at a friend's house in December": {
+      "raw": "tops: sequined blouse\nbottoms: fitted pencil skirt\nall-body: shimmering mermaid gown\nouterwear: velvet wrap coat\nshoes: glittery high heels\nbags: clutch purse\nhats: feathered tiara\njewellery: diamond choker\naccessories: pearl earrings\nscarves: fur-lined wrap\nsunglasses: gold hoop frames",
+      "check": {
+        "valid": false,
+        "n_slots": 11,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "put together an outfit for a trip to the snowy mountains": {
+      "raw": "tops: cozy cotton sweater\nbottoms: fitted snow pants\nall-body: wool ski pantsuit\nouterwear: insulated parka coat\nshoes: waterproof boots\nbags: crossbody backpack\nhats: beanie\njewellery: leather bracelet\naccessories: scarf\nsunglasses: polarized ski shades\nscarves: neck warmer",
+      "check": {
+        "valid": false,
+        "n_slots": 11,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "help me put together an old money style outfit": {
+      "raw": "tops: crisp white shirt\nbottoms: tailored navy wool trousers\nall-body: fitted grey wool pencil skirt\nouterwear: double-breasted black leather jacket\nshoes: patent leather oxford shoes\nbags: small leather tote bag\nhats: silk bowler hat\njewellery: diamond stud earrings\naccessories: gold chain watch\nscarves: silk camel scarf",
+      "check": {
+        "valid": false,
+        "n_slots": 10,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "design a Christmas outfit for a guy who lives alone": {
+      "raw": "tops: red flannel shirt\nbottoms: black jeans\nall-body: burgundy velvet jumpsuit\nouterwear: faux fur bomber jacket\nshoes: brown leather boots\nbags: black leather crossbody bag\nhats: red pom pom beanie\njewellery: silver hoop earrings\naccessories: red leather belt\nscarves: white cashmere scarf\nsunglasses: black cat-eye sunglasses",
+      "check": {
+        "valid": false,
+        "n_slots": 11,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    },
+    "I'm going to class at school today and it's winter, what should I wear?": {
+      "raw": "tops: sweater vest\nbottoms: fitted jeans\nall-body: knee-length wool dress\nouterwear: leather biker jacket\nshoes: ankle booties\nbags: crossbody bag\nhats: beret\njewellery: stud earrings\naccessories: leather belt\nsunglasses: small metal frames\nscarves: chunky knit scarf",
+      "check": {
+        "valid": false,
+        "n_slots": 11,
+        "clash": true,
+        "unknown": 0,
+        "dup": 0,
+        "english": true
+      }
+    }
+  }
+}

@@ -1,4 +1,4 @@
-"""Training data of the outfit prior: Xinyu's request -> outfit pairs (data/pairs/*/pairs_*.jsonl.gz).
+"""Training data of the outfit prior: Xinyu's LLM-written request -> outfit pairs (data/pairs/llm/pairs_llm_*.jsonl.gz).
 
 Every pair gives a request, the outfit's items (one Polyvore item id per slot) and
 the same items as short cleaned names ('plan': 'slot: name' lines), i.e. exactly
@@ -14,11 +14,8 @@ import torch
 
 from .flow_prior import SLOT_ID, SLOTS
 
-DEFAULT_TRAIN = ['data/pairs/llm/pairs_llm_train.jsonl.gz',
-                 'data/pairs/template/pairs_template_train.jsonl.gz',
-                 'data/pairs/title/pairs_title_train.jsonl.gz']
-DEFAULT_VALID = ['data/pairs/llm/pairs_llm_valid.jsonl.gz',
-                 'data/pairs/title/pairs_title_valid.jsonl.gz']
+DEFAULT_TRAIN = ['data/pairs/llm/pairs_llm_train.jsonl.gz']
+DEFAULT_VALID = ['data/pairs/llm/pairs_llm_valid.jsonl.gz']
 
 
 def read_pairs(paths: List[str]) -> List[dict]:

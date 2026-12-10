@@ -4,37 +4,9 @@
     "outfits": 22689,
     "unique_requests": 54730
   },
-  "template_train": {
-    "pairs": 30916,
-    "outfits": 20289,
-    "unique_requests": 24550
-  },
-  "title_train": {
-    "pairs": 9654,
-    "outfits": 9654,
-    "unique_requests": 4572
-  },
   "llm_valid": {
     "pairs": 6057,
     "outfits": 2126,
     "unique_requests": 5670
-  },
-  "template_valid": {
-    "pairs": 3658,
-    "outfits": 2100,
-    "unique_requests": 3168
-  },
-  "title_valid": {
-    "pairs": 1939,
-    "outfits": 1939,
-    "unique_requests": 1440
-  },
-  "title_test": {
-    "pairs": 5885,
-    "outfits": 5885,
-    "unique_requests": 2947
-  },
-  "ablation_llm_train": 8850,
-  "ablation_template_train": 8850,
-  "ablation_title_train": 8850
+  }
 }
